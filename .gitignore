@@ -13,6 +13,9 @@ venv/
 .mypy_cache/
 .ruff_cache/
 
+# Исходный архив корпуса и его распакованная копия (документы лежат в data/documents)
+ProjectScope_AI_expanded_18_documents*
+
 # Node.js
 node_modules/
 

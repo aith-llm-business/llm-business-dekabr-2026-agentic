@@ -1,0 +1,125 @@
+{
+  "description": "Тестовые запросы для оценки поиска контекста. relevant_chunks — фрагменты, без которых ответ на запрос неполон (эталон размечен вручную по документам до прогона оценки). ID фрагментов — из src/chunker.py: <файл без .md>#<номер раздела>.",
+  "reporting_date": "2026-12-18",
+  "cases": [
+    {
+      "id": "Q01",
+      "category": "overdue",
+      "query": "Какие задачи просрочены на отчётную дату 2026-12-18?",
+      "relevant_chunks": ["progress_report#03", "status_glossary#02", "weekly_coordination_notes#05"],
+      "expected_answer": "TASK-002 (срок 2026-12-15, в работе) и TASK-003 (срок 2026-12-17, заблокирована)"
+    },
+    {
+      "id": "Q02",
+      "category": "overdue",
+      "query": "Почему TASK-004 не считается просроченной?",
+      "relevant_chunks": ["progress_report#03", "project_plan#05"],
+      "expected_answer": "Плановый срок 2026-12-21 ещё не наступил на 2026-12-18"
+    },
+    {
+      "id": "Q03",
+      "category": "overdue",
+      "query": "По какому правилу задача считается просроченной?",
+      "relevant_chunks": ["project_plan#05", "status_glossary#02", "progress_report#03"],
+      "expected_answer": "Плановый срок раньше отчётной даты и статус не «Завершена»"
+    },
+    {
+      "id": "Q04",
+      "category": "blockers",
+      "query": "Почему заблокирована интеграция платёжного модуля TASK-003?",
+      "relevant_chunks": ["tasks#03", "meeting_02#01", "progress_report#04"],
+      "expected_answer": "Нет доступа к тестовому API платёжного провайдера"
+    },
+    {
+      "id": "Q05",
+      "category": "blockers",
+      "query": "Когда ожидается получение доступа к тестовому API провайдера?",
+      "relevant_chunks": ["meeting_02#02", "provider_correspondence_log#05", "progress_report#04"],
+      "expected_answer": "Ориентир — не позднее 2026-12-19; это прогноз, а не подтверждённый факт"
+    },
+    {
+      "id": "Q06",
+      "category": "blockers",
+      "query": "Что мешает завершить разработку личного кабинета?",
+      "relevant_chunks": ["tasks#02", "task_002_worklog#02", "meeting_02#04", "risk_history#03"],
+      "expected_answer": "Не завершена проверка сохранения изменений профиля"
+    },
+    {
+      "id": "Q07",
+      "category": "owners",
+      "query": "Кто отвечает за платёжную интеграцию?",
+      "relevant_chunks": ["tasks#03", "team_and_responsibilities#01", "project_plan#06"],
+      "expected_answer": "Сергей Волков"
+    },
+    {
+      "id": "Q08",
+      "category": "owners",
+      "query": "Кто ответственный за комплексное тестирование TASK-005?",
+      "relevant_chunks": ["tasks#05", "qa_execution_plan#00", "team_and_responsibilities#01"],
+      "expected_answer": "Елена Кузнецова"
+    },
+    {
+      "id": "Q09",
+      "category": "owners",
+      "query": "Кто принимает решение о готовности к пилотному запуску?",
+      "relevant_chunks": ["release_readiness_checklist#04", "qa_execution_plan#05", "tasks#06"],
+      "expected_answer": "Мария Орлова, руководитель проекта"
+    },
+    {
+      "id": "Q10",
+      "category": "deadlines",
+      "query": "Какой плановый срок завершения личного кабинета?",
+      "relevant_chunks": ["tasks#02", "project_plan#02", "project_plan#03"],
+      "expected_answer": "2026-12-15"
+    },
+    {
+      "id": "Q11",
+      "category": "deadlines",
+      "query": "Когда запланировано комплексное тестирование?",
+      "relevant_chunks": ["project_plan#02", "qa_execution_plan#00", "tasks#05"],
+      "expected_answer": "2026-12-22 — 2026-12-26"
+    },
+    {
+      "id": "Q12",
+      "category": "agreements",
+      "query": "О чём договорились на встрече 8 декабря?",
+      "relevant_chunks": ["meeting_01#05"],
+      "expected_answer": "Петров завершает авторизацию к 10.12, Смирнова продолжает ЛК, Волков уточняет дату API, Кузнецова готовит сценарии"
+    },
+    {
+      "id": "Q13",
+      "category": "agreements",
+      "query": "Какие решения и следующие действия приняты на встрече 16 декабря?",
+      "relevant_chunks": ["meeting_02#05", "meeting_02#02"],
+      "expected_answer": "Орлова проверяет доступ 19.12, Волков начинает интеграцию после доступа, Кузнецова продолжает сценарии, пересмотр влияния на следующей встрече"
+    },
+    {
+      "id": "Q14",
+      "category": "agreements",
+      "query": "Утверждался ли перенос базовых сроков задач?",
+      "relevant_chunks": ["weekly_coordination_notes#06", "team_and_responsibilities#04", "meeting_00_kickoff_2026-11-24#03"],
+      "expected_answer": "Нет: новые базовые сроки не утверждались, изменения фиксируются только отдельным решением"
+    },
+    {
+      "id": "Q15",
+      "category": "risks",
+      "query": "Какие риски связаны с задержкой тестового API?",
+      "relevant_chunks": ["risk_history#01", "meeting_02#06", "meeting_01#06"],
+      "expected_answer": "RISK-001 задержка интеграции и комплексного тестирования; RISK-002 неполные платёжные сценарии"
+    },
+    {
+      "id": "Q16",
+      "category": "progress",
+      "query": "Сколько тест-кейсов уже подготовлено в TASK-004?",
+      "relevant_chunks": ["task_004_test_design_log#03"],
+      "expected_answer": "12 из 18 сценариев"
+    },
+    {
+      "id": "Q17",
+      "category": "blockers",
+      "query": "Что пока неизвестно о предоставлении API провайдером?",
+      "relevant_chunks": ["provider_correspondence_log#07", "open_questions_log#00"],
+      "expected_answer": "Время выдачи, полнота API, доп. согласования, длительность интеграции"
+    }
+  ]
+}
