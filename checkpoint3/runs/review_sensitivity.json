@@ -1,0 +1,24 @@
+{
+  "kind": "sensitivity_to_borderline_review_decisions",
+  "official_outcomes_unchanged": true,
+  "note": "Альтернативный сценарий, не дополнительная разметка и не новый критерий: все отмеченные пограничные not_solved условно приняты. Итоговый review.csv при этом не меняется.",
+  "models": [
+    {
+      "model": "deepseek-flash",
+      "solved": 34,
+      "borderline_not_solved": 3,
+      "solved_if_all_borderline_accepted": 37,
+      "tariff_usd_per_solved": 0.0004088403852974537,
+      "tariff_usd_per_solved_if_all_borderline_accepted": 0.00037569116486793044
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "solved": 41,
+      "borderline_not_solved": 4,
+      "solved_if_all_borderline_accepted": 45,
+      "tariff_usd_per_solved": 0.0006820502889525342,
+      "tariff_usd_per_solved_if_all_borderline_accepted": 0.0006214235966011979
+    }
+  ],
+  "cost_basis": "CNY_usage_tariffs_converted_to_USD, settlement.json"
+}

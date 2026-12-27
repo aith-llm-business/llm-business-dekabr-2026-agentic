@@ -1,0 +1,27 @@
+{
+  "source": "Скриншот панели DeepSeek, предоставленный пользователем в чате",
+  "currency": "CNY",
+  "displayed_interval": "20:00–21:00",
+  "date_visible": false,
+  "timezone_visible": false,
+  "displayed_total": 0.28,
+  "displayed_by_model": {
+    "deepseek-flash": 0.09,
+    "deepseek-v4-pro": 0.18
+  },
+  "experiment_date_utc": "2026-12-26",
+  "experiment_interval_moscow": "20:14:10–20:17:40",
+  "calculated_by_cny_off_peak_rates": {
+    "deepseek-flash": 0.0931394,
+    "deepseek-v4-pro": 0.1873704
+  },
+  "calculated_total_cny": 0.2805098,
+  "tariff_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "assessment": "Пользователь подтвердил дату, московское время и отсутствие других запросов в показанный час. Итог панели 0.28 CNY согласуется с расчётом 0.2805098 CNY с точностью отображения до 0.01 CNY. Точные суммы по моделям рассчитаны из usage и CNY-тарифов, а не восстановлены из подписей панели.",
+  "precision_note": "Подписи моделей 0.09+0.18 дают 0.27, тогда как общий итог 0.28. Политика округления/усечения панели не подтверждена; по этим подписям нельзя восстановить точные расходы каждой модели.",
+  "user_confirmed": {
+    "date": "2026-12-26",
+    "timezone": "Europe/Moscow",
+    "other_requests_in_interval": false
+  }
+}

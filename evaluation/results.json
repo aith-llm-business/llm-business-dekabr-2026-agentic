@@ -1,0 +1,1380 @@
+{
+  "config": {
+    "retriever": "BM25 (Okapi)",
+    "k1": 1.5,
+    "b": 0.75,
+    "k": 5,
+    "documents": 18,
+    "chunks": 122,
+    "cases": 17
+  },
+  "summary": {
+    "recall@5": 0.5588,
+    "micro_recall@5": 0.6,
+    "hit@5": 0.8824,
+    "source_recall@5": 0.7647,
+    "mrr": 0.8059,
+    "relevant_total": 45,
+    "relevant_found": 27,
+    "cases_with_full_recall": 2
+  },
+  "by_category": {
+    "agreements": {
+      "cases": 3,
+      "recall@5": 0.2778,
+      "mrr": 0.6667
+    },
+    "blockers": {
+      "cases": 4,
+      "recall@5": 0.5834,
+      "mrr": 1.0
+    },
+    "deadlines": {
+      "cases": 2,
+      "recall@5": 0.6667,
+      "mrr": 1.0
+    },
+    "overdue": {
+      "cases": 3,
+      "recall@5": 0.8889,
+      "mrr": 0.8333
+    },
+    "owners": {
+      "cases": 3,
+      "recall@5": 0.5556,
+      "mrr": 0.7333
+    },
+    "progress": {
+      "cases": 1,
+      "recall@5": 0.0,
+      "mrr": 0.0
+    },
+    "risks": {
+      "cases": 1,
+      "recall@5": 0.6667,
+      "mrr": 1.0
+    }
+  },
+  "cases": [
+    {
+      "id": "Q01",
+      "category": "overdue",
+      "query": "Какие задачи просрочены на отчётную дату 2026-12-18?",
+      "query_terms": [
+        "задач",
+        "просроч",
+        "отчетн",
+        "дат",
+        "2026-12-18",
+        "date-12-18"
+      ],
+      "relevant_chunks": [
+        "progress_report#03",
+        "status_glossary#02",
+        "weekly_coordination_notes#05"
+      ],
+      "relevant_sources": [
+        "progress_report.md",
+        "status_glossary.md",
+        "weekly_coordination_notes.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "status_glossary#02",
+          "source": "status_glossary.md",
+          "score": 13.6696,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "progress_report#03",
+          "source": "progress_report.md",
+          "score": 12.8466,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "project_plan#05",
+          "source": "project_plan.md",
+          "score": 10.1742,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "task_002_worklog#04",
+          "source": "task_002_worklog.md",
+          "score": 8.3894,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "weekly_coordination_notes#05",
+          "source": "weekly_coordination_notes.md",
+          "score": 8.3821,
+          "relevant": true
+        }
+      ],
+      "recall_at_k": 1.0,
+      "source_recall_at_k": 1.0,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "found": [
+        "progress_report#03",
+        "status_glossary#02",
+        "weekly_coordination_notes#05"
+      ],
+      "missed": []
+    },
+    {
+      "id": "Q02",
+      "category": "overdue",
+      "query": "Почему TASK-004 не считается просроченной?",
+      "query_terms": [
+        "поч",
+        "task-004",
+        "счита",
+        "просрочен"
+      ],
+      "relevant_chunks": [
+        "progress_report#03",
+        "project_plan#05"
+      ],
+      "relevant_sources": [
+        "progress_report.md",
+        "project_plan.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "tasks#08",
+          "source": "tasks.md",
+          "score": 7.6486,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "progress_report#03",
+          "source": "progress_report.md",
+          "score": 6.8131,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "project_plan#05",
+          "source": "project_plan.md",
+          "score": 6.6888,
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "chunk_id": "team_and_responsibilities#04",
+          "source": "team_and_responsibilities.md",
+          "score": 3.738,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "task_002_worklog#04",
+          "source": "task_002_worklog.md",
+          "score": 3.4844,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 1.0,
+      "source_recall_at_k": 1.0,
+      "hit_at_k": true,
+      "reciprocal_rank": 0.5,
+      "found": [
+        "progress_report#03",
+        "project_plan#05"
+      ],
+      "missed": []
+    },
+    {
+      "id": "Q03",
+      "category": "overdue",
+      "query": "По какому правилу задача считается просроченной?",
+      "query_terms": [
+        "как",
+        "правил",
+        "задач",
+        "счита",
+        "просрочен"
+      ],
+      "relevant_chunks": [
+        "project_plan#05",
+        "status_glossary#02",
+        "progress_report#03"
+      ],
+      "relevant_sources": [
+        "progress_report.md",
+        "project_plan.md",
+        "status_glossary.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "progress_report#03",
+          "source": "progress_report.md",
+          "score": 10.6689,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tasks#08",
+          "source": "tasks.md",
+          "score": 9.6529,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "project_plan#05",
+          "source": "project_plan.md",
+          "score": 7.9556,
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "chunk_id": "task_002_worklog#04",
+          "source": "task_002_worklog.md",
+          "score": 4.8543,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "team_and_responsibilities#04",
+          "source": "team_and_responsibilities.md",
+          "score": 3.738,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.6667,
+      "source_recall_at_k": 0.6667,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "found": [
+        "project_plan#05",
+        "progress_report#03"
+      ],
+      "missed": [
+        {
+          "chunk_id": "status_glossary#02",
+          "rank": 15,
+          "score": 1.4486,
+          "query_terms_absent_in_chunk": [
+            "как",
+            "правил",
+            "счита",
+            "просрочен"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "category": "blockers",
+      "query": "Почему заблокирована интеграция платёжного модуля TASK-003?",
+      "query_terms": [
+        "поч",
+        "заблокирова",
+        "интеграц",
+        "платежн",
+        "модул",
+        "task-003"
+      ],
+      "relevant_chunks": [
+        "tasks#03",
+        "meeting_02#01",
+        "progress_report#04"
+      ],
+      "relevant_sources": [
+        "meeting_02.md",
+        "progress_report.md",
+        "tasks.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "tasks#03",
+          "source": "tasks.md",
+          "score": 10.9024,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "meeting_02#01",
+          "source": "meeting_02.md",
+          "score": 7.667,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "meeting_01#03",
+          "source": "meeting_01.md",
+          "score": 6.7015,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "project_plan#04",
+          "source": "project_plan.md",
+          "score": 6.6901,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "progress_report#03",
+          "source": "progress_report.md",
+          "score": 6.4788,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.6667,
+      "source_recall_at_k": 1.0,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "found": [
+        "tasks#03",
+        "meeting_02#01"
+      ],
+      "missed": [
+        {
+          "chunk_id": "progress_report#04",
+          "rank": 13,
+          "score": 4.8254,
+          "query_terms_absent_in_chunk": [
+            "поч",
+            "интеграц",
+            "модул"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "category": "blockers",
+      "query": "Когда ожидается получение доступа к тестовому API провайдера?",
+      "query_terms": [
+        "ожида",
+        "получен",
+        "доступ",
+        "тестов",
+        "api",
+        "провайдер"
+      ],
+      "relevant_chunks": [
+        "meeting_02#02",
+        "provider_correspondence_log#05",
+        "progress_report#04"
+      ],
+      "relevant_sources": [
+        "meeting_02.md",
+        "progress_report.md",
+        "provider_correspondence_log.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "progress_report#04",
+          "source": "progress_report.md",
+          "score": 11.777,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "meeting_02#02",
+          "source": "meeting_02.md",
+          "score": 10.597,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "meeting_01#03",
+          "source": "meeting_01.md",
+          "score": 8.6,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "task_004_test_design_log#05",
+          "source": "task_004_test_design_log.md",
+          "score": 8.5832,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "tasks#03",
+          "source": "tasks.md",
+          "score": 8.3643,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.6667,
+      "source_recall_at_k": 0.6667,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "found": [
+        "meeting_02#02",
+        "progress_report#04"
+      ],
+      "missed": [
+        {
+          "chunk_id": "provider_correspondence_log#05",
+          "rank": 47,
+          "score": 1.8434,
+          "query_terms_absent_in_chunk": [
+            "ожида",
+            "получен",
+            "доступ",
+            "тестов",
+            "api"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "category": "blockers",
+      "query": "Что мешает завершить разработку личного кабинета?",
+      "query_terms": [
+        "меша",
+        "заверш",
+        "разработк",
+        "личн",
+        "кабинет"
+      ],
+      "relevant_chunks": [
+        "tasks#02",
+        "task_002_worklog#02",
+        "meeting_02#04",
+        "risk_history#03"
+      ],
+      "relevant_sources": [
+        "meeting_02.md",
+        "risk_history.md",
+        "task_002_worklog.md",
+        "tasks.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "tasks#02",
+          "source": "tasks.md",
+          "score": 8.4032,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "task_002_worklog#02",
+          "source": "task_002_worklog.md",
+          "score": 7.3598,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "release_readiness_checklist#01",
+          "source": "release_readiness_checklist.md",
+          "score": 6.2837,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "meeting_01#02",
+          "source": "meeting_01.md",
+          "score": 6.0716,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "project_plan#04",
+          "source": "project_plan.md",
+          "score": 5.8478,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.5,
+      "source_recall_at_k": 0.5,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "found": [
+        "tasks#02",
+        "task_002_worklog#02"
+      ],
+      "missed": [
+        {
+          "chunk_id": "meeting_02#04",
+          "rank": 16,
+          "score": 4.2308,
+          "query_terms_absent_in_chunk": [
+            "меша",
+            "заверш",
+            "разработк"
+          ]
+        },
+        {
+          "chunk_id": "risk_history#03",
+          "rank": 8,
+          "score": 5.12,
+          "query_terms_absent_in_chunk": [
+            "меша",
+            "разработк"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "category": "owners",
+      "query": "Кто отвечает за платёжную интеграцию?",
+      "query_terms": [
+        "отвеча",
+        "платежн",
+        "интеграц"
+      ],
+      "relevant_chunks": [
+        "tasks#03",
+        "team_and_responsibilities#01",
+        "project_plan#06"
+      ],
+      "relevant_sources": [
+        "project_plan.md",
+        "tasks.md",
+        "team_and_responsibilities.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "meeting_00_kickoff_2026-11-24#02",
+          "source": "meeting_00_kickoff_2026-11-24.md",
+          "score": 6.158,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "meeting_01#03",
+          "source": "meeting_01.md",
+          "score": 4.191,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "meeting_02#01",
+          "source": "meeting_02.md",
+          "score": 3.9921,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "project_plan#04",
+          "source": "project_plan.md",
+          "score": 3.6754,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "tasks#03",
+          "source": "tasks.md",
+          "score": 3.5397,
+          "relevant": true
+        }
+      ],
+      "recall_at_k": 0.3333,
+      "source_recall_at_k": 0.6667,
+      "hit_at_k": true,
+      "reciprocal_rank": 0.2,
+      "found": [
+        "tasks#03"
+      ],
+      "missed": [
+        {
+          "chunk_id": "team_and_responsibilities#01",
+          "rank": 40,
+          "score": 1.2025,
+          "query_terms_absent_in_chunk": [
+            "отвеча",
+            "платежн"
+          ]
+        },
+        {
+          "chunk_id": "project_plan#06",
+          "rank": 14,
+          "score": 2.4259,
+          "query_terms_absent_in_chunk": [
+            "отвеча"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "category": "owners",
+      "query": "Кто ответственный за комплексное тестирование TASK-005?",
+      "query_terms": [
+        "ответствен",
+        "комплексн",
+        "тестирован",
+        "task-005"
+      ],
+      "relevant_chunks": [
+        "tasks#05",
+        "qa_execution_plan#00",
+        "team_and_responsibilities#01"
+      ],
+      "relevant_sources": [
+        "qa_execution_plan.md",
+        "tasks.md",
+        "team_and_responsibilities.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "qa_execution_plan#00",
+          "source": "qa_execution_plan.md",
+          "score": 9.0669,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tasks#05",
+          "source": "tasks.md",
+          "score": 8.7389,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "progress_report#05",
+          "source": "progress_report.md",
+          "score": 7.0668,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "qa_execution_plan#06",
+          "source": "qa_execution_plan.md",
+          "score": 6.4276,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "task_004_test_design_log#04",
+          "source": "task_004_test_design_log.md",
+          "score": 5.2635,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.6667,
+      "source_recall_at_k": 0.6667,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "found": [
+        "tasks#05",
+        "qa_execution_plan#00"
+      ],
+      "missed": [
+        {
+          "chunk_id": "team_and_responsibilities#01",
+          "rank": 16,
+          "score": 3.7022,
+          "query_terms_absent_in_chunk": [
+            "комплексн",
+            "тестирован"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "category": "owners",
+      "query": "Кто принимает решение о готовности к пилотному запуску?",
+      "query_terms": [
+        "принима",
+        "решен",
+        "готовност",
+        "пилотн",
+        "запуск"
+      ],
+      "relevant_chunks": [
+        "release_readiness_checklist#04",
+        "qa_execution_plan#05",
+        "tasks#06"
+      ],
+      "relevant_sources": [
+        "qa_execution_plan.md",
+        "release_readiness_checklist.md",
+        "tasks.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "release_readiness_checklist#04",
+          "source": "release_readiness_checklist.md",
+          "score": 16.6612,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tasks#06",
+          "source": "tasks.md",
+          "score": 10.3976,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "release_readiness_checklist#02",
+          "source": "release_readiness_checklist.md",
+          "score": 10.1372,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "release_readiness_checklist#00",
+          "source": "release_readiness_checklist.md",
+          "score": 9.9343,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "release_readiness_checklist#03",
+          "source": "release_readiness_checklist.md",
+          "score": 9.8576,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.6667,
+      "source_recall_at_k": 0.6667,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "found": [
+        "release_readiness_checklist#04",
+        "tasks#06"
+      ],
+      "missed": [
+        {
+          "chunk_id": "qa_execution_plan#05",
+          "rank": 9,
+          "score": 8.4832,
+          "query_terms_absent_in_chunk": [
+            "пилотн",
+            "запуск"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "category": "deadlines",
+      "query": "Какой плановый срок завершения личного кабинета?",
+      "query_terms": [
+        "планов",
+        "срок",
+        "завершен",
+        "личн",
+        "кабинет"
+      ],
+      "relevant_chunks": [
+        "tasks#02",
+        "project_plan#02",
+        "project_plan#03"
+      ],
+      "relevant_sources": [
+        "project_plan.md",
+        "tasks.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "tasks#02",
+          "source": "tasks.md",
+          "score": 7.8555,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "project_plan#03",
+          "source": "project_plan.md",
+          "score": 7.8368,
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "chunk_id": "task_002_worklog#00",
+          "source": "task_002_worklog.md",
+          "score": 7.6594,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "tasks#04",
+          "source": "tasks.md",
+          "score": 7.4723,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "task_002_worklog#04",
+          "source": "task_002_worklog.md",
+          "score": 7.1301,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.6667,
+      "source_recall_at_k": 1.0,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "found": [
+        "tasks#02",
+        "project_plan#03"
+      ],
+      "missed": [
+        {
+          "chunk_id": "project_plan#02",
+          "rank": 7,
+          "score": 6.6007,
+          "query_terms_absent_in_chunk": [
+            "срок"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "category": "deadlines",
+      "query": "Когда запланировано комплексное тестирование?",
+      "query_terms": [
+        "запланирова",
+        "комплексн",
+        "тестирован"
+      ],
+      "relevant_chunks": [
+        "project_plan#02",
+        "qa_execution_plan#00",
+        "tasks#05"
+      ],
+      "relevant_sources": [
+        "project_plan.md",
+        "qa_execution_plan.md",
+        "tasks.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "tasks#05",
+          "source": "tasks.md",
+          "score": 8.239,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "meeting_02#03",
+          "source": "meeting_02.md",
+          "score": 5.7539,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "progress_report#05",
+          "source": "progress_report.md",
+          "score": 5.2297,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "qa_execution_plan#00",
+          "source": "qa_execution_plan.md",
+          "score": 5.0145,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "chunk_id": "qa_execution_plan#06",
+          "source": "qa_execution_plan.md",
+          "score": 4.302,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.6667,
+      "source_recall_at_k": 0.6667,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "found": [
+        "qa_execution_plan#00",
+        "tasks#05"
+      ],
+      "missed": [
+        {
+          "chunk_id": "project_plan#02",
+          "rank": 8,
+          "score": 3.9367,
+          "query_terms_absent_in_chunk": [
+            "запланирова"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "category": "agreements",
+      "query": "О чём договорились на встрече 8 декабря?",
+      "query_terms": [
+        "договор",
+        "встреч",
+        "2026-12-08",
+        "date-12-08"
+      ],
+      "relevant_chunks": [
+        "meeting_01#05"
+      ],
+      "relevant_sources": [
+        "meeting_01.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "provider_correspondence_log#03",
+          "source": "provider_correspondence_log.md",
+          "score": 8.9626,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "meeting_01#06",
+          "source": "meeting_01.md",
+          "score": 7.7778,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "meeting_01#00",
+          "source": "meeting_01.md",
+          "score": 7.4789,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "meeting_01#03",
+          "source": "meeting_01.md",
+          "score": 7.4789,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "meeting_01#02",
+          "source": "meeting_01.md",
+          "score": 7.3248,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.0,
+      "source_recall_at_k": 1.0,
+      "hit_at_k": false,
+      "reciprocal_rank": 0.0,
+      "found": [],
+      "missed": [
+        {
+          "chunk_id": "meeting_01#05",
+          "rank": 9,
+          "score": 6.3318,
+          "query_terms_absent_in_chunk": [
+            "договор"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "category": "agreements",
+      "query": "Какие решения и следующие действия приняты на встрече 16 декабря?",
+      "query_terms": [
+        "решен",
+        "след",
+        "действ",
+        "принят",
+        "встреч",
+        "2026-12-16",
+        "date-12-16"
+      ],
+      "relevant_chunks": [
+        "meeting_02#05",
+        "meeting_02#02"
+      ],
+      "relevant_sources": [
+        "meeting_02.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "meeting_02#05",
+          "source": "meeting_02.md",
+          "score": 15.0344,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "task_002_worklog#05",
+          "source": "task_002_worklog.md",
+          "score": 8.4851,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "progress_report#07",
+          "source": "progress_report.md",
+          "score": 8.2331,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "meeting_02#07",
+          "source": "meeting_02.md",
+          "score": 7.9793,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "status_glossary#03",
+          "source": "status_glossary.md",
+          "score": 7.7316,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.5,
+      "source_recall_at_k": 1.0,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "found": [
+        "meeting_02#05"
+      ],
+      "missed": [
+        {
+          "chunk_id": "meeting_02#02",
+          "rank": 11,
+          "score": 6.2773,
+          "query_terms_absent_in_chunk": [
+            "решен",
+            "след",
+            "действ",
+            "принят"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "category": "agreements",
+      "query": "Утверждался ли перенос базовых сроков задач?",
+      "query_terms": [
+        "утвержда",
+        "перенос",
+        "базов",
+        "срок",
+        "задач"
+      ],
+      "relevant_chunks": [
+        "weekly_coordination_notes#06",
+        "team_and_responsibilities#04",
+        "meeting_00_kickoff_2026-11-24#03"
+      ],
+      "relevant_sources": [
+        "meeting_00_kickoff_2026-11-24.md",
+        "team_and_responsibilities.md",
+        "weekly_coordination_notes.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "weekly_coordination_notes#06",
+          "source": "weekly_coordination_notes.md",
+          "score": 13.4406,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tasks#01",
+          "source": "tasks.md",
+          "score": 4.8783,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "task_002_worklog#01",
+          "source": "task_002_worklog.md",
+          "score": 4.3008,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "progress_report#03",
+          "source": "progress_report.md",
+          "score": 4.2852,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "document_register#02",
+          "source": "document_register.md",
+          "score": 4.179,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.3333,
+      "source_recall_at_k": 0.3333,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "found": [
+        "weekly_coordination_notes#06"
+      ],
+      "missed": [
+        {
+          "chunk_id": "team_and_responsibilities#04",
+          "rank": null,
+          "score": 0.0,
+          "query_terms_absent_in_chunk": [
+            "утвержда",
+            "перенос",
+            "базов",
+            "срок",
+            "задач"
+          ]
+        },
+        {
+          "chunk_id": "meeting_00_kickoff_2026-11-24#03",
+          "rank": 9,
+          "score": 3.6256,
+          "query_terms_absent_in_chunk": [
+            "утвержда",
+            "перенос",
+            "задач"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "category": "risks",
+      "query": "Какие риски связаны с задержкой тестового API?",
+      "query_terms": [
+        "риск",
+        "связа",
+        "задержк",
+        "тестов",
+        "api"
+      ],
+      "relevant_chunks": [
+        "risk_history#01",
+        "meeting_02#06",
+        "meeting_01#06"
+      ],
+      "relevant_sources": [
+        "meeting_01.md",
+        "meeting_02.md",
+        "risk_history.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "meeting_02#06",
+          "source": "meeting_02.md",
+          "score": 9.4813,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "progress_report#06",
+          "source": "progress_report.md",
+          "score": 8.3443,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "progress_report#05",
+          "source": "progress_report.md",
+          "score": 7.2091,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "risk_history#01",
+          "source": "risk_history.md",
+          "score": 6.4283,
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "chunk_id": "risk_history#03",
+          "source": "risk_history.md",
+          "score": 5.7073,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.6667,
+      "source_recall_at_k": 0.6667,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "found": [
+        "risk_history#01",
+        "meeting_02#06"
+      ],
+      "missed": [
+        {
+          "chunk_id": "meeting_01#06",
+          "rank": 8,
+          "score": 5.4299,
+          "query_terms_absent_in_chunk": [
+            "связа",
+            "задержк"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "category": "progress",
+      "query": "Сколько тест-кейсов уже подготовлено в TASK-004?",
+      "query_terms": [
+        "скольк",
+        "тест",
+        "кейс",
+        "подготовл",
+        "task-004"
+      ],
+      "relevant_chunks": [
+        "task_004_test_design_log#03"
+      ],
+      "relevant_sources": [
+        "task_004_test_design_log.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "task_004_test_design_log#01",
+          "source": "task_004_test_design_log.md",
+          "score": 7.9437,
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "chunk_id": "qa_execution_plan#01",
+          "source": "qa_execution_plan.md",
+          "score": 6.675,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "qa_execution_plan#04",
+          "source": "qa_execution_plan.md",
+          "score": 6.1003,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "open_questions_log#00",
+          "source": "open_questions_log.md",
+          "score": 5.957,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "risk_history#02",
+          "source": "risk_history.md",
+          "score": 4.985,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.0,
+      "source_recall_at_k": 1.0,
+      "hit_at_k": false,
+      "reciprocal_rank": 0.0,
+      "found": [],
+      "missed": [
+        {
+          "chunk_id": "task_004_test_design_log#03",
+          "rank": 7,
+          "score": 4.4968,
+          "query_terms_absent_in_chunk": [
+            "скольк",
+            "тест",
+            "кейс"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "category": "blockers",
+      "query": "Что пока неизвестно о предоставлении API провайдером?",
+      "query_terms": [
+        "пок",
+        "неизвестн",
+        "предоставлен",
+        "api",
+        "провайдер"
+      ],
+      "relevant_chunks": [
+        "provider_correspondence_log#07",
+        "open_questions_log#00"
+      ],
+      "relevant_sources": [
+        "open_questions_log.md",
+        "provider_correspondence_log.md"
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "provider_correspondence_log#07",
+          "source": "provider_correspondence_log.md",
+          "score": 10.961,
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "chunk_id": "status_glossary#04",
+          "source": "status_glossary.md",
+          "score": 7.5785,
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "chunk_id": "meeting_02#01",
+          "source": "meeting_02.md",
+          "score": 6.3886,
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "chunk_id": "meeting_02#02",
+          "source": "meeting_02.md",
+          "score": 6.0575,
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "chunk_id": "meeting_01#05",
+          "source": "meeting_01.md",
+          "score": 5.331,
+          "relevant": false
+        }
+      ],
+      "recall_at_k": 0.5,
+      "source_recall_at_k": 0.5,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "found": [
+        "provider_correspondence_log#07"
+      ],
+      "missed": [
+        {
+          "chunk_id": "open_questions_log#00",
+          "rank": 42,
+          "score": 1.0793,
+          "query_terms_absent_in_chunk": [
+            "пок",
+            "неизвестн",
+            "предоставлен",
+            "провайдер"
+          ]
+        }
+      ]
+    }
+  ]
+}

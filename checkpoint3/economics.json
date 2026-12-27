@@ -1,0 +1,87 @@
+{
+  "kind": "explicit_assumptions_not_benchmarks",
+  "currency": "USD",
+  "expected_load": 1000,
+  "load_scenarios": [
+    100,
+    1000,
+    10000
+  ],
+  "api_planning": {
+    "pricing_period": "peak",
+    "input_tokens_per_call": 3000,
+    "output_tokens_per_call": 400,
+    "cached_fraction": 0,
+    "calls_per_run": 1.05,
+    "success_fraction": 0.9
+  },
+  "server": {
+    "model": "deepseek-flash",
+    "weights_repo": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "weights_revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+    "hardware": "Supermicro SYS-821GE-TNHR: 8 x H200 141GB, dual Xeon 8568Y+, 2TB RAM, 8 x 7.68TB NVMe",
+    "purchase_usd": 365500,
+    "delivery_setup_usd": 10000,
+    "lifetime_months": 36,
+    "hosting_excluding_power_usd_month": 500,
+    "maintenance_usd_month": 400,
+    "hours_per_month": 720,
+    "availability": 0.95,
+    "utilization_limit": 0.7,
+    "peak_to_mean": 3,
+    "idle_kw": 2,
+    "active_kw": 8,
+    "pue": 1.3,
+    "electricity_usd_kwh": 0.12,
+    "external_fixed_monthly_usd": 0,
+    "external_variable_usd_per_run": 0,
+    "prefill_tokens_per_second": 1000,
+    "decode_tokens_per_second": 60,
+    "overhead_seconds_per_call": 0.2,
+    "local_success_relative_to_api": 1,
+    "throughput_sensitivity_factors": [
+      0.5,
+      1,
+      2
+    ],
+    "success_sensitivity_factors": [
+      0.8,
+      1
+    ],
+    "performance_is_measured": false,
+    "max_sequence_tokens": 8192,
+    "concurrency": 1,
+    "weights_storage_gb": 510,
+    "weights_runtime_reserve_gb": 150,
+    "kv_cache_reserve_gb": 64,
+    "workspace_reserve_gb": 128,
+    "gpu_memory_gb": 1128,
+    "source": "https://gpusales.net/hardware/supermicro-sys-821ge-tnhr-8x-nvidia-h200-sxm5-141gb-server-gs-1002",
+    "performance_reference": {
+      "source": "https://www.zstack-cloud.com/resource/contents/blogs/6730.html",
+      "published_at": "2026-12-21",
+      "checked_at": "2026-12-27",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "hardware": "8 x H200 SXM 141GB NVSwitch; 2 x Xeon 8568Y+; 2TB RAM",
+      "engine": "vLLM 0.34, gpuworks/gpuworks-runner:cuda13.0-vllm0.34.0-r1, mixed FP8/FP4, FP8 KV, TP8 + DSpark",
+      "published_decode_tps": 309,
+      "published_prefill_tps_lower_bound": 42000,
+      "published_workloads": "1K/1K, 8K/1K, 1K/8K, concurrency 1–512; prefill 42K+ получен на длинном входе 200K",
+      "planning_discount": "Расчёт использует 60 decode и 1000 prefill tok/s: соответственно 5.15x и не менее 42x ниже опубликованных ориентиров. Это консервативный сценарий, не перенос замера 200K на наш вход ~1.2K. Проверяются дополнительно x0.5/x2."
+    }
+  },
+  "notes": [
+    "planning не использует API-замеры: длины и доля решений заданы как допущения.",
+    "Скорость собственного узла — консервативное допущение ниже опубликованного ориентира той же модели на том же классе узла; это не наш локальный замер.",
+    "При измеренном режиме вход/выход/число вызовов/доля решений берутся из summary.json; производительность сервера остаётся допущением.",
+    "Сопоставимость точности API и опубликованных смешанных весов не подтверждена; проверка локальных исходов обязательна до покупки.",
+    "Цена в USD для узла в США; доставка/установка — допущение, налог принят 0 и не является котировкой для России."
+  ],
+  "expected_load_is_assumed": true,
+  "load_basis": {
+    "assumed_users": 10,
+    "assumed_solved_queries_per_workday": 5,
+    "assumed_workdays": 20,
+    "source": "README.md: сценарий еженедельного мониторинга проекта; количественных данных первого чекпоинта нет. Все числа в формуле — плановые допущения, не сведения о реальных пользователях."
+  }
+}
