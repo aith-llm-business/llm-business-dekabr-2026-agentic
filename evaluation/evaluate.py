@@ -60,10 +60,10 @@ def evaluate(builder: ContextBuilder, cases: list[dict], k: int = 5) -> dict:
         missed = [cid for cid in relevant if cid not in top_ids]
         first_rank = next((i for i, cid in enumerate(top_ids, start=1) if cid in relevant), None)
 
-        query_terms = list(dict.fromkeys(tokenize(case["query"])))
+        query_terms = list(dict.fromkeys(tokenize(case["query"], retriever.default_year)))
         misses = []
         for cid in missed:
-            chunk_terms = set(tokenize(by_id[cid].search_text))
+            chunk_terms = set(tokenize(by_id[cid].search_text, retriever.default_year))
             rank, score = rank_of.get(cid, (None, 0.0))
             misses.append(
                 {

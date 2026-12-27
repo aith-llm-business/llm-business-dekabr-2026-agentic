@@ -116,6 +116,18 @@ class TextProcessingTest(unittest.TestCase):
         self.assertIn("2026-12-19", tokens)
         self.assertNotIn("за", tokens)
 
+    def test_date_formats_and_calendar_validation(self):
+        for day, month, iso in [(8, "декабря", "2026-12-08"),
+                                (1, "января", "2026-01-01"),
+                                (29, "февраля", "2024-02-29")]:
+            with self.subTest(iso=iso):
+                self.assertEqual(tokenize(f"{day} {month} {iso[:4]} года"),
+                                 tokenize(f"{iso} года"))
+                self.assertEqual(tokenize(f"{day} {month}", int(iso[:4])), tokenize(iso))
+        self.assertNotIn("2026-02-31", tokenize("31 февраля 2026"))
+        self.assertEqual(tokenize("8 декабря"), ["date-12-08"])
+        self.assertNotEqual(tokenize("2025-12-08"), tokenize("2026-12-08"))
+
     def test_stemming_unifies_forms(self):
         self.assertEqual(stem_ru("задачи"), stem_ru("задача"))
         self.assertEqual(stem_ru("блокеры"), stem_ru("блокер"))
@@ -124,6 +136,29 @@ class TextProcessingTest(unittest.TestCase):
 
 
 class RetrieverTest(unittest.TestCase):
+    def test_meeting_date_formats_have_identical_ranking(self):
+        rankings = [BUILDER.retriever.search(f"О чём договорились на встрече {value}?", 122)
+                    for value in ("8 декабря", "8 декабря 2026", "2026-12-08")]
+        self.assertEqual(rankings[0], rankings[1])
+        self.assertEqual(rankings[1], rankings[2])
+        rank = next(i for i, result in enumerate(rankings[0], 1)
+                    if result.chunk.chunk_id == "meeting_01#05")
+        self.assertLessEqual(rank, 10)
+        agreement = next(c for c in BUILDER.chunks if c.chunk_id == "meeting_01#05")
+        self.assertIn("2026-12-08", agreement.search_text)
+        self.assertNotIn("2026-12-08", agreement.text)
+
+    def test_year_is_not_guessed_for_multi_year_corpus(self):
+        chunks = chunk_documents([
+            Document("a.md", "# A\n## Встреча\n8 декабря 2025"),
+            Document("b.md", "# B\n## Встреча\n2026-12-08"),
+        ])
+        retriever = BM25Retriever(chunks)
+        self.assertIsNone(retriever.default_year)
+        self.assertEqual(len(retriever.search("8 декабря")), 2)
+        self.assertEqual(retriever.search("2025-12-08")[0].chunk.source, "a.md")
+        self.assertEqual(retriever.search("2026-12-08")[0].chunk.source, "b.md")
+
     def test_returns_at_most_five_sorted(self):
         results = BUILDER.retriever.search("просроченные задачи")
         self.assertLessEqual(len(results), 5)

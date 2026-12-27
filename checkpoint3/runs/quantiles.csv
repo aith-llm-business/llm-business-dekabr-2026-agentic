@@ -1,0 +1,9 @@
+model,metric,n,missing,p50,p90,p95
+deepseek-flash,duration_seconds,51,0,1.7135304729999916,2.2518310900013603,2.852602768998622
+deepseek-flash,input_tokens,51,0,1174.0,1354.0,1381.0
+deepseek-flash,output_tokens,51,0,326.0,450.0,476.5
+deepseek-flash,total_tokens,51,0,1493.0,1670.0,1719.5
+deepseek-v4-pro,duration_seconds,51,0,2.235426170998835,3.20944888199665,3.478845072997501
+deepseek-v4-pro,input_tokens,51,0,1171.0,1351.0,1378.0
+deepseek-v4-pro,output_tokens,51,0,145.0,239.0,282.5
+deepseek-v4-pro,total_tokens,51,0,1290.0,1497.0,1554.0

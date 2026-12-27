@@ -23,3 +23,12 @@ node_modules/
 .DS_Store
 .idea/
 .vscode/
+
+# Локальная подготовка, бюджет и блокировка платного эксперимента
+checkpoint3/prepared.json
+checkpoint3/.budget-ledger.json
+checkpoint3/.execution.lock
+# Снимки денежного баланса — только локально; для PR нужны обезличенные расходы по вызовам
+checkpoint3/**/balance_before.json
+checkpoint3/**/balance_after.json
+checkpoint3/**/completion.json

@@ -37,6 +37,7 @@ class Chunk:
     heading_path: tuple[str, ...]
     text: str  # текст фрагмента, как в документе (с заголовком раздела)
     position: int = 0  # порядковый номер в документе
+    search_metadata: str = ""  # метаданные шапки только для поиска
 
     @property
     def section(self) -> str:
@@ -45,7 +46,7 @@ class Chunk:
     @property
     def search_text(self) -> str:
         """Текст для индексации: путь заголовков + содержимое."""
-        return f"{self.section}\n{self.text}"
+        return f"{self.section}\n{self.search_metadata}\n{self.text}"
 
 
 @dataclass
@@ -156,7 +157,10 @@ def _split_long(text: str, max_chars: int) -> list[str]:
 def chunk_document(doc: Document, max_chars: int = DEFAULT_MAX_CHARS) -> list[Chunk]:
     stem = doc.source.rsplit(".", 1)[0]
     chunks: list[Chunk] = []
-    for section in _split_sections(doc.text):
+    sections = _split_sections(doc.text)
+    meeting_date = next((line.strip() for line in sections[0].lines
+                         if re.match(r"^\*\*Дата встречи:\*\*", line)), "")
+    for section in sections:
         if not _has_body(section.lines):
             continue
         body = "\n".join(section.lines).strip()
@@ -169,6 +173,7 @@ def chunk_document(doc: Document, max_chars: int = DEFAULT_MAX_CHARS) -> list[Ch
                     heading_path=section.path,
                     text=part.strip(),
                     position=idx,
+                    search_metadata=meeting_date if meeting_date not in part else "",
                 )
             )
     return chunks

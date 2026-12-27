@@ -9,14 +9,14 @@
     "cases": 17
   },
   "summary": {
-    "recall@5": 0.5392,
-    "micro_recall@5": 0.5778,
+    "recall@5": 0.5588,
+    "micro_recall@5": 0.6,
     "hit@5": 0.8824,
-    "source_recall@5": 0.7059,
+    "source_recall@5": 0.7647,
     "mrr": 0.8059,
     "relevant_total": 45,
-    "relevant_found": 26,
-    "cases_with_full_recall": 1
+    "relevant_found": 27,
+    "cases_with_full_recall": 2
   },
   "by_category": {
     "agreements": {
@@ -36,7 +36,7 @@
     },
     "overdue": {
       "cases": 3,
-      "recall@5": 0.7778,
+      "recall@5": 0.8889,
       "mrr": 0.8333
     },
     "owners": {
@@ -65,7 +65,8 @@
         "просроч",
         "отчетн",
         "дат",
-        "2026-12-18"
+        "2026-12-18",
+        "date-12-18"
       ],
       "relevant_chunks": [
         "progress_report#03",
@@ -82,58 +83,48 @@
           "rank": 1,
           "chunk_id": "status_glossary#02",
           "source": "status_glossary.md",
-          "score": 13.0343,
+          "score": 13.6696,
           "relevant": true
         },
         {
           "rank": 2,
           "chunk_id": "progress_report#03",
           "source": "progress_report.md",
-          "score": 12.4044,
+          "score": 12.8466,
           "relevant": true
         },
         {
           "rank": 3,
           "chunk_id": "project_plan#05",
           "source": "project_plan.md",
-          "score": 9.3065,
+          "score": 10.1742,
           "relevant": false
         },
         {
           "rank": 4,
-          "chunk_id": "progress_report#00",
-          "source": "progress_report.md",
-          "score": 6.8491,
+          "chunk_id": "task_002_worklog#04",
+          "source": "task_002_worklog.md",
+          "score": 8.3894,
           "relevant": false
         },
         {
           "rank": 5,
-          "chunk_id": "project_plan#00",
-          "source": "project_plan.md",
-          "score": 6.2482,
-          "relevant": false
+          "chunk_id": "weekly_coordination_notes#05",
+          "source": "weekly_coordination_notes.md",
+          "score": 8.3821,
+          "relevant": true
         }
       ],
-      "recall_at_k": 0.6667,
-      "source_recall_at_k": 0.6667,
+      "recall_at_k": 1.0,
+      "source_recall_at_k": 1.0,
       "hit_at_k": true,
       "reciprocal_rank": 1.0,
       "found": [
         "progress_report#03",
-        "status_glossary#02"
+        "status_glossary#02",
+        "weekly_coordination_notes#05"
       ],
-      "missed": [
-        {
-          "chunk_id": "weekly_coordination_notes#05",
-          "rank": 11,
-          "score": 4.4332,
-          "query_terms_absent_in_chunk": [
-            "задач",
-            "отчетн",
-            "2026-12-18"
-          ]
-        }
-      ]
+      "missed": []
     },
     {
       "id": "Q02",
@@ -158,35 +149,35 @@
           "rank": 1,
           "chunk_id": "tasks#08",
           "source": "tasks.md",
-          "score": 7.5565,
+          "score": 7.6486,
           "relevant": false
         },
         {
           "rank": 2,
           "chunk_id": "progress_report#03",
           "source": "progress_report.md",
-          "score": 6.9439,
+          "score": 6.8131,
           "relevant": true
         },
         {
           "rank": 3,
           "chunk_id": "project_plan#05",
           "source": "project_plan.md",
-          "score": 6.7651,
+          "score": 6.6888,
           "relevant": true
         },
         {
           "rank": 4,
           "chunk_id": "team_and_responsibilities#04",
           "source": "team_and_responsibilities.md",
-          "score": 3.694,
+          "score": 3.738,
           "relevant": false
         },
         {
           "rank": 5,
           "chunk_id": "task_002_worklog#04",
           "source": "task_002_worklog.md",
-          "score": 3.4388,
+          "score": 3.4844,
           "relevant": false
         }
       ],
@@ -226,35 +217,35 @@
           "rank": 1,
           "chunk_id": "progress_report#03",
           "source": "progress_report.md",
-          "score": 10.8997,
+          "score": 10.6689,
           "relevant": true
         },
         {
           "rank": 2,
           "chunk_id": "tasks#08",
           "source": "tasks.md",
-          "score": 9.544,
+          "score": 9.6529,
           "relevant": false
         },
         {
           "rank": 3,
           "chunk_id": "project_plan#05",
           "source": "project_plan.md",
-          "score": 8.0463,
+          "score": 7.9556,
           "relevant": true
         },
         {
           "rank": 4,
           "chunk_id": "task_002_worklog#04",
           "source": "task_002_worklog.md",
-          "score": 4.7909,
+          "score": 4.8543,
           "relevant": false
         },
         {
           "rank": 5,
           "chunk_id": "team_and_responsibilities#04",
           "source": "team_and_responsibilities.md",
-          "score": 3.694,
+          "score": 3.738,
           "relevant": false
         }
       ],
@@ -269,8 +260,8 @@
       "missed": [
         {
           "chunk_id": "status_glossary#02",
-          "rank": 16,
-          "score": 1.4524,
+          "rank": 15,
+          "score": 1.4486,
           "query_terms_absent_in_chunk": [
             "как",
             "правил",
@@ -307,35 +298,35 @@
           "rank": 1,
           "chunk_id": "tasks#03",
           "source": "tasks.md",
-          "score": 10.8587,
+          "score": 10.9024,
           "relevant": true
         },
         {
           "rank": 2,
           "chunk_id": "meeting_02#01",
           "source": "meeting_02.md",
-          "score": 7.8892,
+          "score": 7.667,
           "relevant": true
         },
         {
           "rank": 3,
           "chunk_id": "meeting_01#03",
           "source": "meeting_01.md",
-          "score": 6.9453,
+          "score": 6.7015,
           "relevant": false
         },
         {
           "rank": 4,
-          "chunk_id": "progress_report#03",
-          "source": "progress_report.md",
-          "score": 6.6835,
+          "chunk_id": "project_plan#04",
+          "source": "project_plan.md",
+          "score": 6.6901,
           "relevant": false
         },
         {
           "rank": 5,
-          "chunk_id": "project_plan#04",
-          "source": "project_plan.md",
-          "score": 6.6164,
+          "chunk_id": "progress_report#03",
+          "source": "progress_report.md",
+          "score": 6.4788,
           "relevant": false
         }
       ],
@@ -350,8 +341,8 @@
       "missed": [
         {
           "chunk_id": "progress_report#04",
-          "rank": 12,
-          "score": 4.8804,
+          "rank": 13,
+          "score": 4.8254,
           "query_terms_absent_in_chunk": [
             "поч",
             "интеграц",
@@ -387,35 +378,35 @@
           "rank": 1,
           "chunk_id": "progress_report#04",
           "source": "progress_report.md",
-          "score": 11.8851,
+          "score": 11.777,
           "relevant": true
         },
         {
           "rank": 2,
           "chunk_id": "meeting_02#02",
           "source": "meeting_02.md",
-          "score": 11.0132,
+          "score": 10.597,
           "relevant": true
         },
         {
           "rank": 3,
           "chunk_id": "meeting_01#03",
           "source": "meeting_01.md",
-          "score": 9.0138,
+          "score": 8.6,
           "relevant": false
         },
         {
           "rank": 4,
           "chunk_id": "task_004_test_design_log#05",
           "source": "task_004_test_design_log.md",
-          "score": 8.491,
+          "score": 8.5832,
           "relevant": false
         },
         {
           "rank": 5,
           "chunk_id": "tasks#03",
           "source": "tasks.md",
-          "score": 8.3282,
+          "score": 8.3643,
           "relevant": false
         }
       ],
@@ -431,7 +422,7 @@
         {
           "chunk_id": "provider_correspondence_log#05",
           "rank": 47,
-          "score": 1.8212,
+          "score": 1.8434,
           "query_terms_absent_in_chunk": [
             "ожида",
             "получен",
@@ -470,35 +461,35 @@
           "rank": 1,
           "chunk_id": "tasks#02",
           "source": "tasks.md",
-          "score": 8.3799,
+          "score": 8.4032,
           "relevant": true
         },
         {
           "rank": 2,
           "chunk_id": "task_002_worklog#02",
           "source": "task_002_worklog.md",
-          "score": 7.2642,
+          "score": 7.3598,
           "relevant": true
         },
         {
           "rank": 3,
-          "chunk_id": "meeting_01#02",
-          "source": "meeting_01.md",
-          "score": 6.3158,
+          "chunk_id": "release_readiness_checklist#01",
+          "source": "release_readiness_checklist.md",
+          "score": 6.2837,
           "relevant": false
         },
         {
           "rank": 4,
-          "chunk_id": "release_readiness_checklist#01",
-          "source": "release_readiness_checklist.md",
-          "score": 6.2498,
+          "chunk_id": "meeting_01#02",
+          "source": "meeting_01.md",
+          "score": 6.0716,
           "relevant": false
         },
         {
           "rank": 5,
           "chunk_id": "project_plan#04",
           "source": "project_plan.md",
-          "score": 5.7798,
+          "score": 5.8478,
           "relevant": false
         }
       ],
@@ -513,8 +504,8 @@
       "missed": [
         {
           "chunk_id": "meeting_02#04",
-          "rank": 17,
-          "score": 4.3295,
+          "rank": 16,
+          "score": 4.2308,
           "query_terms_absent_in_chunk": [
             "меша",
             "заверш",
@@ -523,8 +514,8 @@
         },
         {
           "chunk_id": "risk_history#03",
-          "rank": 11,
-          "score": 5.0625,
+          "rank": 8,
+          "score": 5.12,
           "query_terms_absent_in_chunk": [
             "меша",
             "разработк"
@@ -556,35 +547,35 @@
           "rank": 1,
           "chunk_id": "meeting_00_kickoff_2026-11-24#02",
           "source": "meeting_00_kickoff_2026-11-24.md",
-          "score": 6.0121,
+          "score": 6.158,
           "relevant": false
         },
         {
           "rank": 2,
           "chunk_id": "meeting_01#03",
           "source": "meeting_01.md",
-          "score": 4.314,
+          "score": 4.191,
           "relevant": false
         },
         {
           "rank": 3,
           "chunk_id": "meeting_02#01",
           "source": "meeting_02.md",
-          "score": 4.079,
+          "score": 3.9921,
           "relevant": false
         },
         {
           "rank": 4,
           "chunk_id": "project_plan#04",
           "source": "project_plan.md",
-          "score": 3.6368,
+          "score": 3.6754,
           "relevant": false
         },
         {
           "rank": 5,
           "chunk_id": "tasks#03",
           "source": "tasks.md",
-          "score": 3.5264,
+          "score": 3.5397,
           "relevant": true
         }
       ],
@@ -598,8 +589,8 @@
       "missed": [
         {
           "chunk_id": "team_and_responsibilities#01",
-          "rank": 41,
-          "score": 1.1817,
+          "rank": 40,
+          "score": 1.2025,
           "query_terms_absent_in_chunk": [
             "отвеча",
             "платежн"
@@ -607,8 +598,8 @@
         },
         {
           "chunk_id": "project_plan#06",
-          "rank": 15,
-          "score": 2.3895,
+          "rank": 14,
+          "score": 2.4259,
           "query_terms_absent_in_chunk": [
             "отвеча"
           ]
@@ -640,35 +631,35 @@
           "rank": 1,
           "chunk_id": "qa_execution_plan#00",
           "source": "qa_execution_plan.md",
-          "score": 9.3026,
+          "score": 9.0669,
           "relevant": true
         },
         {
           "rank": 2,
           "chunk_id": "tasks#05",
           "source": "tasks.md",
-          "score": 8.7234,
+          "score": 8.7389,
           "relevant": true
         },
         {
           "rank": 3,
           "chunk_id": "progress_report#05",
           "source": "progress_report.md",
-          "score": 7.0055,
+          "score": 7.0668,
           "relevant": false
         },
         {
           "rank": 4,
           "chunk_id": "qa_execution_plan#06",
           "source": "qa_execution_plan.md",
-          "score": 6.3692,
+          "score": 6.4276,
           "relevant": false
         },
         {
           "rank": 5,
           "chunk_id": "task_004_test_design_log#04",
           "source": "task_004_test_design_log.md",
-          "score": 5.1987,
+          "score": 5.2635,
           "relevant": false
         }
       ],
@@ -684,7 +675,7 @@
         {
           "chunk_id": "team_and_responsibilities#01",
           "rank": 16,
-          "score": 3.6478,
+          "score": 3.7022,
           "query_terms_absent_in_chunk": [
             "комплексн",
             "тестирован"
@@ -718,35 +709,35 @@
           "rank": 1,
           "chunk_id": "release_readiness_checklist#04",
           "source": "release_readiness_checklist.md",
-          "score": 16.5177,
+          "score": 16.6612,
           "relevant": true
         },
         {
           "rank": 2,
           "chunk_id": "tasks#06",
           "source": "tasks.md",
-          "score": 10.3692,
+          "score": 10.3976,
           "relevant": true
         },
         {
           "rank": 3,
-          "chunk_id": "release_readiness_checklist#00",
+          "chunk_id": "release_readiness_checklist#02",
           "source": "release_readiness_checklist.md",
-          "score": 10.0385,
+          "score": 10.1372,
           "relevant": false
         },
         {
           "rank": 4,
-          "chunk_id": "release_readiness_checklist#02",
+          "chunk_id": "release_readiness_checklist#00",
           "source": "release_readiness_checklist.md",
-          "score": 10.0207,
+          "score": 9.9343,
           "relevant": false
         },
         {
           "rank": 5,
           "chunk_id": "release_readiness_checklist#03",
           "source": "release_readiness_checklist.md",
-          "score": 9.7729,
+          "score": 9.8576,
           "relevant": false
         }
       ],
@@ -762,7 +753,7 @@
         {
           "chunk_id": "qa_execution_plan#05",
           "rank": 9,
-          "score": 8.3887,
+          "score": 8.4832,
           "query_terms_absent_in_chunk": [
             "пилотн",
             "запуск"
@@ -793,37 +784,37 @@
       "retrieved": [
         {
           "rank": 1,
-          "chunk_id": "project_plan#03",
-          "source": "project_plan.md",
-          "score": 8.1747,
+          "chunk_id": "tasks#02",
+          "source": "tasks.md",
+          "score": 7.8555,
           "relevant": true
         },
         {
           "rank": 2,
-          "chunk_id": "tasks#02",
-          "source": "tasks.md",
-          "score": 7.8271,
+          "chunk_id": "project_plan#03",
+          "source": "project_plan.md",
+          "score": 7.8368,
           "relevant": true
         },
         {
           "rank": 3,
           "chunk_id": "task_002_worklog#00",
           "source": "task_002_worklog.md",
-          "score": 7.7827,
+          "score": 7.6594,
           "relevant": false
         },
         {
           "rank": 4,
           "chunk_id": "tasks#04",
           "source": "tasks.md",
-          "score": 7.4353,
+          "score": 7.4723,
           "relevant": false
         },
         {
           "rank": 5,
-          "chunk_id": "progress_report#03",
-          "source": "progress_report.md",
-          "score": 7.1206,
+          "chunk_id": "task_002_worklog#04",
+          "source": "task_002_worklog.md",
+          "score": 7.1301,
           "relevant": false
         }
       ],
@@ -838,8 +829,8 @@
       "missed": [
         {
           "chunk_id": "project_plan#02",
-          "rank": 6,
-          "score": 7.0811,
+          "rank": 7,
+          "score": 6.6007,
           "query_terms_absent_in_chunk": [
             "срок"
           ]
@@ -870,40 +861,40 @@
           "rank": 1,
           "chunk_id": "tasks#05",
           "source": "tasks.md",
-          "score": 8.2231,
+          "score": 8.239,
           "relevant": true
         },
         {
           "rank": 2,
           "chunk_id": "meeting_02#03",
           "source": "meeting_02.md",
-          "score": 5.9807,
+          "score": 5.7539,
           "relevant": false
         },
         {
           "rank": 3,
           "chunk_id": "progress_report#05",
           "source": "progress_report.md",
-          "score": 5.1924,
+          "score": 5.2297,
           "relevant": false
         },
         {
           "rank": 4,
           "chunk_id": "qa_execution_plan#00",
           "source": "qa_execution_plan.md",
-          "score": 5.1153,
+          "score": 5.0145,
           "relevant": true
         },
         {
           "rank": 5,
-          "chunk_id": "project_plan#03",
-          "source": "project_plan.md",
-          "score": 4.31,
+          "chunk_id": "qa_execution_plan#06",
+          "source": "qa_execution_plan.md",
+          "score": 4.302,
           "relevant": false
         }
       ],
       "recall_at_k": 0.6667,
-      "source_recall_at_k": 1.0,
+      "source_recall_at_k": 0.6667,
       "hit_at_k": true,
       "reciprocal_rank": 1.0,
       "found": [
@@ -913,8 +904,8 @@
       "missed": [
         {
           "chunk_id": "project_plan#02",
-          "rank": 7,
-          "score": 4.1902,
+          "rank": 8,
+          "score": 3.9367,
           "query_terms_absent_in_chunk": [
             "запланирова"
           ]
@@ -928,8 +919,8 @@
       "query_terms": [
         "договор",
         "встреч",
-        "8",
-        "декабр"
+        "2026-12-08",
+        "date-12-08"
       ],
       "relevant_chunks": [
         "meeting_01#05"
@@ -942,52 +933,50 @@
           "rank": 1,
           "chunk_id": "provider_correspondence_log#03",
           "source": "provider_correspondence_log.md",
-          "score": 10.2066,
+          "score": 8.9626,
           "relevant": false
         },
         {
           "rank": 2,
-          "chunk_id": "task_002_worklog#02",
-          "source": "task_002_worklog.md",
-          "score": 5.6129,
+          "chunk_id": "meeting_01#06",
+          "source": "meeting_01.md",
+          "score": 7.7778,
           "relevant": false
         },
         {
           "rank": 3,
-          "chunk_id": "risk_history#01",
-          "source": "risk_history.md",
-          "score": 5.0783,
+          "chunk_id": "meeting_01#00",
+          "source": "meeting_01.md",
+          "score": 7.4789,
           "relevant": false
         },
         {
           "rank": 4,
-          "chunk_id": "document_register#00",
-          "source": "document_register.md",
-          "score": 4.529,
+          "chunk_id": "meeting_01#03",
+          "source": "meeting_01.md",
+          "score": 7.4789,
           "relevant": false
         },
         {
           "rank": 5,
-          "chunk_id": "meeting_00_kickoff_2026-11-24#02",
-          "source": "meeting_00_kickoff_2026-11-24.md",
-          "score": 4.4956,
+          "chunk_id": "meeting_01#02",
+          "source": "meeting_01.md",
+          "score": 7.3248,
           "relevant": false
         }
       ],
       "recall_at_k": 0.0,
-      "source_recall_at_k": 0.0,
+      "source_recall_at_k": 1.0,
       "hit_at_k": false,
       "reciprocal_rank": 0.0,
       "found": [],
       "missed": [
         {
           "chunk_id": "meeting_01#05",
-          "rank": 39,
-          "score": 1.5153,
+          "rank": 9,
+          "score": 6.3318,
           "query_terms_absent_in_chunk": [
-            "договор",
-            "8",
-            "декабр"
+            "договор"
           ]
         }
       ]
@@ -1002,8 +991,8 @@
         "действ",
         "принят",
         "встреч",
-        "16",
-        "декабр"
+        "2026-12-16",
+        "date-12-16"
       ],
       "relevant_chunks": [
         "meeting_02#05",
@@ -1017,35 +1006,35 @@
           "rank": 1,
           "chunk_id": "meeting_02#05",
           "source": "meeting_02.md",
-          "score": 11.656,
+          "score": 15.0344,
           "relevant": true
         },
         {
           "rank": 2,
           "chunk_id": "task_002_worklog#05",
           "source": "task_002_worklog.md",
-          "score": 8.4242,
+          "score": 8.4851,
           "relevant": false
         },
         {
           "rank": 3,
           "chunk_id": "progress_report#07",
           "source": "progress_report.md",
-          "score": 8.1923,
+          "score": 8.2331,
           "relevant": false
         },
         {
           "rank": 4,
-          "chunk_id": "task_002_worklog#02",
-          "source": "task_002_worklog.md",
-          "score": 7.797,
+          "chunk_id": "meeting_02#07",
+          "source": "meeting_02.md",
+          "score": 7.9793,
           "relevant": false
         },
         {
           "rank": 5,
-          "chunk_id": "provider_correspondence_log#05",
-          "source": "provider_correspondence_log.md",
-          "score": 7.7306,
+          "chunk_id": "status_glossary#03",
+          "source": "status_glossary.md",
+          "score": 7.7316,
           "relevant": false
         }
       ],
@@ -1059,15 +1048,13 @@
       "missed": [
         {
           "chunk_id": "meeting_02#02",
-          "rank": 59,
-          "score": 1.579,
+          "rank": 11,
+          "score": 6.2773,
           "query_terms_absent_in_chunk": [
             "решен",
             "след",
             "действ",
-            "принят",
-            "16",
-            "декабр"
+            "принят"
           ]
         }
       ]
@@ -1098,35 +1085,35 @@
           "rank": 1,
           "chunk_id": "weekly_coordination_notes#06",
           "source": "weekly_coordination_notes.md",
-          "score": 13.2901,
+          "score": 13.4406,
           "relevant": true
         },
         {
           "rank": 2,
           "chunk_id": "tasks#01",
           "source": "tasks.md",
-          "score": 4.9395,
+          "score": 4.8783,
           "relevant": false
         },
         {
           "rank": 3,
-          "chunk_id": "progress_report#03",
-          "source": "progress_report.md",
-          "score": 4.3615,
+          "chunk_id": "task_002_worklog#01",
+          "source": "task_002_worklog.md",
+          "score": 4.3008,
           "relevant": false
         },
         {
           "rank": 4,
-          "chunk_id": "task_002_worklog#01",
-          "source": "task_002_worklog.md",
-          "score": 4.255,
+          "chunk_id": "progress_report#03",
+          "source": "progress_report.md",
+          "score": 4.2852,
           "relevant": false
         },
         {
           "rank": 5,
           "chunk_id": "document_register#02",
           "source": "document_register.md",
-          "score": 4.1106,
+          "score": 4.179,
           "relevant": false
         }
       ],
@@ -1152,8 +1139,8 @@
         },
         {
           "chunk_id": "meeting_00_kickoff_2026-11-24#03",
-          "rank": 10,
-          "score": 3.5289,
+          "rank": 9,
+          "score": 3.6256,
           "query_terms_absent_in_chunk": [
             "утвержда",
             "перенос",
@@ -1188,35 +1175,35 @@
           "rank": 1,
           "chunk_id": "meeting_02#06",
           "source": "meeting_02.md",
-          "score": 9.6654,
+          "score": 9.4813,
           "relevant": true
         },
         {
           "rank": 2,
           "chunk_id": "progress_report#06",
           "source": "progress_report.md",
-          "score": 8.2527,
+          "score": 8.3443,
           "relevant": false
         },
         {
           "rank": 3,
           "chunk_id": "progress_report#05",
           "source": "progress_report.md",
-          "score": 7.1493,
+          "score": 7.2091,
           "relevant": false
         },
         {
           "rank": 4,
           "chunk_id": "risk_history#01",
           "source": "risk_history.md",
-          "score": 6.3242,
+          "score": 6.4283,
           "relevant": true
         },
         {
           "rank": 5,
-          "chunk_id": "meeting_02#02",
-          "source": "meeting_02.md",
-          "score": 5.8458,
+          "chunk_id": "risk_history#03",
+          "source": "risk_history.md",
+          "score": 5.7073,
           "relevant": false
         }
       ],
@@ -1231,8 +1218,8 @@
       "missed": [
         {
           "chunk_id": "meeting_01#06",
-          "rank": 6,
-          "score": 5.6519,
+          "rank": 8,
+          "score": 5.4299,
           "query_terms_absent_in_chunk": [
             "связа",
             "задержк"
@@ -1262,35 +1249,35 @@
           "rank": 1,
           "chunk_id": "task_004_test_design_log#01",
           "source": "task_004_test_design_log.md",
-          "score": 7.848,
+          "score": 7.9437,
           "relevant": false
         },
         {
           "rank": 2,
           "chunk_id": "qa_execution_plan#01",
           "source": "qa_execution_plan.md",
-          "score": 6.6064,
+          "score": 6.675,
           "relevant": false
         },
         {
           "rank": 3,
           "chunk_id": "qa_execution_plan#04",
           "source": "qa_execution_plan.md",
-          "score": 6.0268,
+          "score": 6.1003,
           "relevant": false
         },
         {
           "rank": 4,
           "chunk_id": "open_questions_log#00",
           "source": "open_questions_log.md",
-          "score": 5.8693,
+          "score": 5.957,
           "relevant": false
         },
         {
           "rank": 5,
           "chunk_id": "risk_history#02",
           "source": "risk_history.md",
-          "score": 4.9275,
+          "score": 4.985,
           "relevant": false
         }
       ],
@@ -1303,7 +1290,7 @@
         {
           "chunk_id": "task_004_test_design_log#03",
           "rank": 7,
-          "score": 4.437,
+          "score": 4.4968,
           "query_terms_absent_in_chunk": [
             "скольк",
             "тест",
@@ -1336,35 +1323,35 @@
           "rank": 1,
           "chunk_id": "provider_correspondence_log#07",
           "source": "provider_correspondence_log.md",
-          "score": 10.8466,
+          "score": 10.961,
           "relevant": true
         },
         {
           "rank": 2,
           "chunk_id": "status_glossary#04",
           "source": "status_glossary.md",
-          "score": 7.4794,
+          "score": 7.5785,
           "relevant": false
         },
         {
           "rank": 3,
           "chunk_id": "meeting_02#01",
           "source": "meeting_02.md",
-          "score": 6.6062,
+          "score": 6.3886,
           "relevant": false
         },
         {
           "rank": 4,
           "chunk_id": "meeting_02#02",
           "source": "meeting_02.md",
-          "score": 6.3629,
+          "score": 6.0575,
           "relevant": false
         },
         {
           "rank": 5,
           "chunk_id": "meeting_01#05",
           "source": "meeting_01.md",
-          "score": 5.6063,
+          "score": 5.331,
           "relevant": false
         }
       ],
@@ -1379,7 +1366,7 @@
         {
           "chunk_id": "open_questions_log#00",
           "rank": 42,
-          "score": 1.0662,
+          "score": 1.0793,
           "query_terms_absent_in_chunk": [
             "пок",
             "неизвестн",

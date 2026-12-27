@@ -1,0 +1,41 @@
+{
+  "status": "aggregate_reconciled_to_dashboard_precision",
+  "currency_of_observed_charge": "CNY",
+  "dashboard_total_cny": 0.28,
+  "calculated_total_cny": 0.2805098,
+  "calculated_by_model_cny": {
+    "deepseek-flash": 0.0931394,
+    "deepseek-v4-pro": 0.1873704
+  },
+  "cny_tariffs_off_peak_per_million": {
+    "deepseek-flash": {
+      "uncached_input": 1.0,
+      "cached_input": 0.02,
+      "output": 4.0
+    },
+    "deepseek-v4-pro": {
+      "uncached_input": 4.5,
+      "cached_input": 0.15,
+      "output": 13.5
+    }
+  },
+  "cny_tariff_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "tariffs_checked_at": "2026-12-26",
+  "calculated_usd_by_saved_tariffs": 0.041451902,
+  "usd_basis": "Итоговое сравнение: CNY-затраты по usage и тарифу / 6.7004 CNY за USD, CFETS 2026-12-25. calculated_usd_by_saved_tariffs сохранён как первоначальный расчёт по USD-тарифам до валютной сверки; он не используется в итоговой цене решения.",
+  "evidence_file": "billing_dashboard_evidence.json",
+  "confirmed_date": "2026-12-26",
+  "confirmed_timezone": "Europe/Moscow",
+  "other_requests_in_interval": false,
+  "superseded_balance_check": {
+    "observed_balance_decrease": {
+      "CNY": "0.10",
+      "USD": "0.00"
+    },
+    "note": "Первоначальные снимки баланса не совпали с итогом панели. Причина расхождения не установлена; в качестве подтверждения общей суммы используется панель расходов и подтверждение пользователя, а не разность этих снимков."
+  },
+  "precision_note": "Подписи моделей 0.09+0.18 дают 0.27, тогда как общий итог 0.28. Политика округления/усечения панели не подтверждена; по этим подписям нельзя восстановить точные расходы каждой модели.",
+  "note": "Общая сумма сверена по панели до точности 0.01 CNY. Точные расходы по моделям рассчитываются по журналу и тарифам. Остатки аккаунта и ключ не публикуются.",
+  "final_calculated_usd_from_cny": 0.04186463494716733,
+  "fx_snapshot": "../settlement.json"
+}

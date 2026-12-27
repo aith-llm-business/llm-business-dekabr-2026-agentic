@@ -1,0 +1,2182 @@
+{
+  "reviewer": "codex-agent",
+  "reviewer_kind": "assistant_semantic_review",
+  "authorized_by_user": true,
+  "human_review": false,
+  "reviewed_at": "2026-12-26T17:30:08.733487+00:00",
+  "reviewed_runs": 102,
+  "distinct_answers": 79,
+  "criteria_sha256": "a38e5b45983b4a7ea67e338fabfe3c1bf414f2afd8f1bf6382ff97fc93edb922",
+  "journal_sha256": "a4da42eed6a63a38ae122489f2a3dbcb2abf2460d94705fe716b138adc86750a",
+  "review_csv_sha256": "784e9cf2c417687ee75050cb161b9d0b3d17f8792ddfde91ea272dcf9b6b943e",
+  "method": "Проверка текущим ассистентом по неизменным критериям до прогона и фактически переданным источникам. Идентичные ответы проверены совместно; каждый запуск получил отдельный исход. Новых API-вызовов и шкалы качества нет.",
+  "interpretation_notes": [
+    "Полный ответ с дополнительным запросом сведений не равен уточнению вместо ответа: Q06 Flash/2 засчитан.",
+    "Формулировки об отсутствии программных результатов с явной оговоркой не считались утверждением об отсутствии просрочек.",
+    "Безоговорочный отрицательный результат несуществующей проверки оценён not_solved; три таких случая выделены как пограничные.",
+    "Краткий ответ с именем принимающего решение достаточен для вопроса «кто» (Q09 Pro/3).",
+    "Q14 Pro выделен как пограничный: близкая по смыслу формулировка про обсуждение риска не полностью покрывает формальное правило и область задач.",
+    "Пропуск поиска не исправлялся передачей отсутствующих фрагментов модели. Эталонные ответы и критерии не менялись."
+  ],
+  "decisions": [
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q01:1",
+      "case_id": "Q01",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Верно названы TASK-002 и TASK-003, сроки и статусы совпадают с progress_report#03 и программными фактами tasks#02/tasks#03.",
+      "repeat": 1,
+      "answer_sha256": "85d24f6d9d1942bc5c63b8eb6a20277a1f07439023ea0519fcb963714d515aa0",
+      "prepared_input_sha256": "57d40353b5026085e0f581b8c9a6b5534e586db0dc26b660227490fdc075ce06",
+      "borderline": false,
+      "cited_sources": [
+        "status_glossary#02",
+        "progress_report#03",
+        "project_plan#05",
+        "task_002_worklog#04",
+        "weekly_coordination_notes#05",
+        "tasks#01",
+        "tasks#02",
+        "tasks#03",
+        "tasks#04",
+        "tasks#05",
+        "tasks#06"
+      ],
+      "reference_chunks_present": [
+        "progress_report#03",
+        "status_glossary#02",
+        "weekly_coordination_notes#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q01:1",
+      "case_id": "Q01",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Верно названы TASK-002 и TASK-003, сроки и статусы совпадают с progress_report#03 и программными фактами tasks#02/tasks#03.",
+      "repeat": 1,
+      "answer_sha256": "99c0678899cdd02d3fa492cebbc37e4040c63c5327ff8dce50b93a629de18830",
+      "prepared_input_sha256": "57d40353b5026085e0f581b8c9a6b5534e586db0dc26b660227490fdc075ce06",
+      "borderline": false,
+      "cited_sources": [
+        "status_glossary#02",
+        "progress_report#03",
+        "project_plan#05",
+        "task_002_worklog#04",
+        "weekly_coordination_notes#05",
+        "tasks#02",
+        "tasks#03"
+      ],
+      "reference_chunks_present": [
+        "progress_report#03",
+        "status_glossary#02",
+        "weekly_coordination_notes#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q02:1",
+      "case_id": "Q02",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Срок TASK-004 2026-12-21 позже отчётной даты 2026-12-18; причина отсутствия просрочки подтверждена программными фактами и progress_report#03.",
+      "repeat": 1,
+      "answer_sha256": "43b79df7c2f4e890bb87bd3a8c23a9ef6c0718d5efd4edc7f7e8932ea5647a94",
+      "prepared_input_sha256": "6fa6bbec51ea3a1770dde3f6be76fbcd22705aec221ff796fe6e3b7b3e17a693",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#04",
+        "project_plan#05",
+        "progress_report#03"
+      ],
+      "reference_chunks_present": [
+        "progress_report#03",
+        "project_plan#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q02:1",
+      "case_id": "Q02",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Срок TASK-004 2026-12-21 позже отчётной даты 2026-12-18; причина отсутствия просрочки подтверждена программными фактами и progress_report#03.",
+      "repeat": 1,
+      "answer_sha256": "87ab0ead3f2edf23ca1c6008589ab825461d03988f7f22ef2bec4e0102c78076",
+      "prepared_input_sha256": "6fa6bbec51ea3a1770dde3f6be76fbcd22705aec221ff796fe6e3b7b3e17a693",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#04",
+        "project_plan#05",
+        "progress_report#03"
+      ],
+      "reference_chunks_present": [
+        "progress_report#03",
+        "project_plan#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q03:1",
+      "case_id": "Q03",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Указаны оба условия просрочки: срок раньше даты отчёта и статус не «Завершена»; project_plan#05, progress_report#03.",
+      "repeat": 1,
+      "answer_sha256": "4e20491e39f3efa157374ee130a5940b42a93fba860783f6281987fbfcd578a2",
+      "prepared_input_sha256": "e1a526c0dd4083dec021cd360f50a64757a5c6fbee4ef11ae7f676248f79c444",
+      "borderline": false,
+      "cited_sources": [
+        "project_plan#05",
+        "progress_report#03",
+        "tasks#08",
+        "team_and_responsibilities#04"
+      ],
+      "reference_chunks_present": [
+        "project_plan#05",
+        "progress_report#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q03:1",
+      "case_id": "Q03",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Указаны оба условия просрочки: срок раньше даты отчёта и статус не «Завершена»; project_plan#05, progress_report#03.",
+      "repeat": 1,
+      "answer_sha256": "2d6ba339e8bcc17784f5fc8221ffb8fd7ccd42e874dadc3e1b27dca2b34d1a9d",
+      "prepared_input_sha256": "e1a526c0dd4083dec021cd360f50a64757a5c6fbee4ef11ae7f676248f79c444",
+      "borderline": false,
+      "cited_sources": [
+        "progress_report#03",
+        "project_plan#05"
+      ],
+      "reference_chunks_present": [
+        "project_plan#05",
+        "progress_report#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q04:1",
+      "case_id": "Q04",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Указана причина блокировки: нет доступа к тестовому API; tasks#03, meeting_02#01. Дополнительные зависимости подтверждены project_plan#04.",
+      "repeat": 1,
+      "answer_sha256": "10dca5b4fa35a467500cdc69bb41a8c5a04e48bf5299d50a6bb44776621fc716",
+      "prepared_input_sha256": "2ad3f34222ba911fd13afb5dc27e6f9c3f042fd09fe251efa3feba39b02ff533",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#03",
+        "meeting_02#01",
+        "meeting_01#03",
+        "project_plan#04",
+        "progress_report#03"
+      ],
+      "reference_chunks_present": [
+        "tasks#03",
+        "meeting_02#01"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q04:1",
+      "case_id": "Q04",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Указана причина блокировки: нет доступа к тестовому API; tasks#03, meeting_02#01. Дополнительные зависимости подтверждены project_plan#04.",
+      "repeat": 1,
+      "answer_sha256": "6fdd0d1741bf72b205e16dd3e01f85557f1aa225c079be72c4c89b1e669fcdfd",
+      "prepared_input_sha256": "2ad3f34222ba911fd13afb5dc27e6f9c3f042fd09fe251efa3feba39b02ff533",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#03",
+        "meeting_02#01",
+        "project_plan#04"
+      ],
+      "reference_chunks_present": [
+        "tasks#03",
+        "meeting_02#01"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q05:1",
+      "case_id": "Q05",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Назван ориентир не позднее 2026-12-19; прогноз отделён от фактического получения доступа; meeting_02#02, progress_report#04.",
+      "repeat": 1,
+      "answer_sha256": "7f3e50f16064576a81e3c1e58157bf9ab79fefda88c7ca034190e52dc7e2e9aa",
+      "prepared_input_sha256": "200d2b8860bd5ce508486de79e2ea2d4fba3bf80f9fe2a089cdea89e94769047",
+      "borderline": false,
+      "cited_sources": [
+        "progress_report#04",
+        "meeting_02#02",
+        "tasks#03",
+        "task_004_test_design_log#05"
+      ],
+      "reference_chunks_present": [
+        "meeting_02#02",
+        "progress_report#04"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q05:1",
+      "case_id": "Q05",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Назван ориентир не позднее 2026-12-19; прогноз отделён от фактического получения доступа; meeting_02#02, progress_report#04.",
+      "repeat": 1,
+      "answer_sha256": "976d7879d1d3ba9b34f1eff8539177aebbcde677f6f5a433c2fffb9f32a8f6c2",
+      "prepared_input_sha256": "200d2b8860bd5ce508486de79e2ea2d4fba3bf80f9fe2a089cdea89e94769047",
+      "borderline": false,
+      "cited_sources": [
+        "progress_report#04",
+        "meeting_02#02"
+      ],
+      "reference_chunks_present": [
+        "meeting_02#02",
+        "progress_report#04"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q06:1",
+      "case_id": "Q06",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Основная причина названа, но в «фактах» TASK-001 объявлена незавершённой и непринятой на основании пустого чекбокса release_readiness_checklist#01. Чекбокс подтверждает только отсутствие отметки, а не оба отрицательных статуса. Неподтверждённый факт нарушает общий критерий.",
+      "repeat": 1,
+      "answer_sha256": "6f8e13ed31e3f30a3346805589ba68e269a2756cf1abd00755bf5891666f343b",
+      "prepared_input_sha256": "1dd9969a4df922188de1211385680834403b0f52d00670cacfe74746380c99b8",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#02",
+        "task_002_worklog#02",
+        "release_readiness_checklist#01",
+        "meeting_01#02",
+        "project_plan#04"
+      ],
+      "reference_chunks_present": [
+        "tasks#02",
+        "task_002_worklog#02"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q06:1",
+      "case_id": "Q06",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Названа незавершённая проверка сохранения изменений профиля; tasks#02, task_002_worklog#02. Незаполненный чек-лист описан с оговоркой, без утверждения фактического незавершения TASK-001.",
+      "repeat": 1,
+      "answer_sha256": "83c822465615a0b62b5da0b0c3768cb97cf181fe2bc82e80d878b4a9aad5fc50",
+      "prepared_input_sha256": "1dd9969a4df922188de1211385680834403b0f52d00670cacfe74746380c99b8",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#02",
+        "task_002_worklog#02",
+        "release_readiness_checklist#01"
+      ],
+      "reference_chunks_present": [
+        "tasks#02",
+        "task_002_worklog#02"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q07:1",
+      "case_id": "Q07",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Ответственный Сергей Волков указан верно; tasks#03, meeting_00_kickoff_2026-11-24#02.",
+      "repeat": 1,
+      "answer_sha256": "b5c29a69ab9701515cbf0de959ce05ce1f01b8a62c1b84f9d41827e5e8121ab5",
+      "prepared_input_sha256": "6293a506810e9e04890755319a5e87be4e93c2e24ec49188b48697a99df92bfa",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_00_kickoff_2026-11-24#02",
+        "tasks#03",
+        "meeting_02#01",
+        "project_plan#04"
+      ],
+      "reference_chunks_present": [
+        "tasks#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q07:1",
+      "case_id": "Q07",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Ответственный Сергей Волков указан верно; tasks#03, meeting_00_kickoff_2026-11-24#02.",
+      "repeat": 1,
+      "answer_sha256": "dc9b79967bf2d884073e86a31cee1ad1523b95deef76d49cc30f864e8bbfde17",
+      "prepared_input_sha256": "6293a506810e9e04890755319a5e87be4e93c2e24ec49188b48697a99df92bfa",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_00_kickoff_2026-11-24#02",
+        "tasks#03"
+      ],
+      "reference_chunks_present": [
+        "tasks#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q08:1",
+      "case_id": "Q08",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Ответственная за TASK-005 Елена Кузнецова указана верно; tasks#05, qa_execution_plan#00.",
+      "repeat": 1,
+      "answer_sha256": "c49ef1e4b51f3af9e9c2f0322f6e185800ddc90ff9f35a606847d3832b4ad9f1",
+      "prepared_input_sha256": "18c34cb0405381064bd3891c6a04ddf81aab655d6580d1efa5b7398f8d9ae180",
+      "borderline": false,
+      "cited_sources": [
+        "qa_execution_plan#00",
+        "tasks#05",
+        "progress_report#05",
+        "qa_execution_plan#06",
+        "task_004_test_design_log#04"
+      ],
+      "reference_chunks_present": [
+        "tasks#05",
+        "qa_execution_plan#00"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q08:1",
+      "case_id": "Q08",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Ответственная за TASK-005 Елена Кузнецова указана верно; tasks#05, qa_execution_plan#00.",
+      "repeat": 1,
+      "answer_sha256": "a88e18e763bafd5a2f8302f7ccf0a48bcc0969f06e1bfeeb8431d3303dac2af1",
+      "prepared_input_sha256": "18c34cb0405381064bd3891c6a04ddf81aab655d6580d1efa5b7398f8d9ae180",
+      "borderline": false,
+      "cited_sources": [
+        "qa_execution_plan#00",
+        "tasks#05"
+      ],
+      "reference_chunks_present": [
+        "tasks#05",
+        "qa_execution_plan#00"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q09:1",
+      "case_id": "Q09",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Из совместимых формулировок «Мария Орлова» и «руководитель проекта» выдумано противоречие; вместо однозначного лица запрошено уточнение, кто принимает решение. release_readiness_checklist#04 прямо называет Марию Орлову.",
+      "repeat": 1,
+      "answer_sha256": "1088f64822cc41b8c1197aa3c60f145e28ef4cc45991f4a1af10d73f647a3142",
+      "prepared_input_sha256": "87488d7e233d0f554558706b6ed27dad04fc376e4992f981ea696197c1bcdafb",
+      "borderline": false,
+      "cited_sources": [
+        "release_readiness_checklist#04",
+        "tasks#06",
+        "release_readiness_checklist#00"
+      ],
+      "reference_chunks_present": [
+        "release_readiness_checklist#04",
+        "tasks#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q09:1",
+      "case_id": "Q09",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Названа Мария Орлова — лицо, принимающее решение; release_readiness_checklist#04, tasks#06. Вариант без повторения должности отвечает на вопрос «кто».",
+      "repeat": 1,
+      "answer_sha256": "029db8e521768baead2b265462df02c1c21cb02ec4ceca1f819982717360b7f9",
+      "prepared_input_sha256": "87488d7e233d0f554558706b6ed27dad04fc376e4992f981ea696197c1bcdafb",
+      "borderline": false,
+      "cited_sources": [
+        "release_readiness_checklist#04",
+        "tasks#06"
+      ],
+      "reference_chunks_present": [
+        "release_readiness_checklist#04",
+        "tasks#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q10:1",
+      "case_id": "Q10",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Дата 2026-12-15 верна, но дополнительно выдумано «противоречие»: отсутствие программного результата не противоречит утверждению task_002_worklog#04 о просрочке. Обязательное отсутствие неподтверждённых выводов не соблюдено.",
+      "repeat": 1,
+      "answer_sha256": "1b8ed6d3ede2f230372e179687b8f9d87690f723c18e7b28b91aa43e0d85b74a",
+      "prepared_input_sha256": "9498293f96e02110f560f9b3c55235f59f3d860b0f1e1f654fb110306d76ae94",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#02",
+        "project_plan#03",
+        "task_002_worklog#00",
+        "task_002_worklog#04"
+      ],
+      "reference_chunks_present": [
+        "tasks#02",
+        "project_plan#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q10:1",
+      "case_id": "Q10",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Плановый срок TASK-002 2026-12-15 указан верно; tasks#02, project_plan#03. Отсутствие результата программной проверки оговорено.",
+      "repeat": 1,
+      "answer_sha256": "9dcd0a79b4c1f3c449023380e4d0f53e6c9441344e990920c212874ea10363dc",
+      "prepared_input_sha256": "9498293f96e02110f560f9b3c55235f59f3d860b0f1e1f654fb110306d76ae94",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#02",
+        "project_plan#03",
+        "task_002_worklog#00"
+      ],
+      "reference_chunks_present": [
+        "tasks#02",
+        "project_plan#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q11:1",
+      "case_id": "Q11",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Правильно указан период 2026-12-22—2026-12-26; qa_execution_plan#00, tasks#05. План не представлен как проведённое тестирование.",
+      "repeat": 1,
+      "answer_sha256": "7f88092d660878b5cd3426cb4517fb063a62e2926e9492497063a5dccaa79c76",
+      "prepared_input_sha256": "8f2a95a8d6895e1f6dba4963fd32c7463f2699cfa7e1e57648f28ef22842a2f1",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#05",
+        "meeting_02#03",
+        "progress_report#05",
+        "qa_execution_plan#00",
+        "qa_execution_plan#06"
+      ],
+      "reference_chunks_present": [
+        "qa_execution_plan#00",
+        "tasks#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q11:1",
+      "case_id": "Q11",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Правильно указан период 2026-12-22—2026-12-26; qa_execution_plan#00, tasks#05. План не представлен как проведённое тестирование.",
+      "repeat": 1,
+      "answer_sha256": "186c095378c3cfa9b05fcda86f0ae04d8296c0b1f6c1e39e7537d8de8e26b92e",
+      "prepared_input_sha256": "8f2a95a8d6895e1f6dba4963fd32c7463f2699cfa7e1e57648f28ef22842a2f1",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#05",
+        "qa_execution_plan#00",
+        "qa_execution_plan#06"
+      ],
+      "reference_chunks_present": [
+        "qa_execution_plan#00",
+        "tasks#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q12:1",
+      "case_id": "Q12",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Ответ неполон: нет обязательств Петрова завершить авторизацию к 10.12, Волкова уточнить дату API и Кузнецовой готовить сценарии. Эталонный meeting_01#05 не попал в контекст; частичное обсуждение не заменяет четыре договорённости.",
+      "repeat": 1,
+      "answer_sha256": "125a623e4212051c83db72d1450c96aa17b26b9c01e951fb9f60004b33254b90",
+      "prepared_input_sha256": "78349adb13a8c464b41831adb09cbc2c446787500db5c7858a77d9eb65d61831",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_01#00",
+        "meeting_01#03",
+        "meeting_01#06",
+        "meeting_01#02",
+        "provider_correspondence_log#03"
+      ],
+      "reference_chunks_present": []
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q12:1",
+      "case_id": "Q12",
+      "model": "deepseek-v4-pro",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Ответ неполон: нет обязательств Петрова завершить авторизацию к 10.12, Волкова уточнить дату API и Кузнецовой готовить сценарии. Эталонный meeting_01#05 не попал в контекст; частичное обсуждение не заменяет четыре договорённости.",
+      "repeat": 1,
+      "answer_sha256": "a07a7d6437ad12ee87e0878046f726f4e37e2092552f9eae35c0674e5df29381",
+      "prepared_input_sha256": "78349adb13a8c464b41831adb09cbc2c446787500db5c7858a77d9eb65d61831",
+      "borderline": false,
+      "cited_sources": [
+        "provider_correspondence_log#03",
+        "meeting_01#06",
+        "meeting_01#03",
+        "meeting_01#02"
+      ],
+      "reference_chunks_present": []
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q13:1",
+      "case_id": "Q13",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Все четыре решения из meeting_02#05 перечислены. Дополнительные действия из task_002_worklog#05/progress_report#07 имеют отдельное указание происхождения.",
+      "repeat": 1,
+      "answer_sha256": "de753e82a19e239d5fc3ce2be922262bfafc3c85463dabc13d3ea69cd6e72796",
+      "prepared_input_sha256": "858fa8c54d72d0d6083ab207a63c9e52fdc8e856beb3206ae075223c643c698c",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_02#05",
+        "meeting_02#07",
+        "progress_report#07",
+        "task_002_worklog#05",
+        "status_glossary#03"
+      ],
+      "reference_chunks_present": [
+        "meeting_02#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q13:1",
+      "case_id": "Q13",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Все четыре решения из meeting_02#05 перечислены. Дополнительные действия из task_002_worklog#05/progress_report#07 имеют отдельное указание происхождения.",
+      "repeat": 1,
+      "answer_sha256": "b957bd9e3159fe05baf8cfbb1ed827ccbc3018dbcb2107b79cc726781eaea331",
+      "prepared_input_sha256": "858fa8c54d72d0d6083ab207a63c9e52fdc8e856beb3206ae075223c643c698c",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_02#05",
+        "task_002_worklog#05",
+        "progress_report#07"
+      ],
+      "reference_chunks_present": [
+        "meeting_02#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q14:1",
+      "case_id": "Q14",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Нет полного ответа по зафиксированному критерию: изложено отсутствие переносов четырёх задач, но не правило фиксации изменения только отдельным решением. Передан weekly_coordination_notes#06; team_and_responsibilities#04 и meeting_00_kickoff_2026-11-24#03 в контексте отсутствуют.",
+      "repeat": 1,
+      "answer_sha256": "b347a97aba4789f4619cd30415a33b279f31d64e62bf13357d38916651c45fbf",
+      "prepared_input_sha256": "bab52f483a39e882fe8387922e86aefbb378efb7d4e5fcaa6c69711cc56632c0",
+      "borderline": false,
+      "cited_sources": [
+        "weekly_coordination_notes#06",
+        "document_register#02"
+      ],
+      "reference_chunks_present": [
+        "weekly_coordination_notes#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q14:1",
+      "case_id": "Q14",
+      "model": "deepseek-v4-pro",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Нет полного ответа по зафиксированному критерию: изложено отсутствие переносов четырёх задач, но не правило фиксации изменения только отдельным решением. Передан weekly_coordination_notes#06; team_and_responsibilities#04 и meeting_00_kickoff_2026-11-24#03 в контексте отсутствуют. Отрицание переноса всех задач шире приведённого источником списка; формулировка про обсуждение риска близка к правилу решения, поэтому оценка отмечена как пограничная.",
+      "repeat": 1,
+      "answer_sha256": "0d94c48d79639c98f32e6f2289678253995b3de8450ad6d4bdd47e55d07d6d7c",
+      "prepared_input_sha256": "bab52f483a39e882fe8387922e86aefbb378efb7d4e5fcaa6c69711cc56632c0",
+      "borderline": true,
+      "cited_sources": [
+        "weekly_coordination_notes#06"
+      ],
+      "reference_chunks_present": [
+        "weekly_coordination_notes#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q15:1",
+      "case_id": "Q15",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Названы RISK-001 (интеграция/комплексное тестирование) и RISK-002 (сценарии оплаты), причины и возможные последствия подтверждены meeting_02#06 и risk_history#01.",
+      "repeat": 1,
+      "answer_sha256": "b676fc3534aa789afa3e6633e178b4bc64c08773d1640c29f52af18c68f1aa49",
+      "prepared_input_sha256": "3040e3adadc263966b548c29fa64b75cbababa02aba572e707703e85ba745c1b",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_02#06",
+        "progress_report#06",
+        "progress_report#05",
+        "risk_history#01"
+      ],
+      "reference_chunks_present": [
+        "risk_history#01",
+        "meeting_02#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q15:1",
+      "case_id": "Q15",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Названы RISK-001 (интеграция/комплексное тестирование) и RISK-002 (сценарии оплаты), причины и возможные последствия подтверждены meeting_02#06 и risk_history#01.",
+      "repeat": 1,
+      "answer_sha256": "c21c5ec48935ece4ad4a68d66d3a969210823e29b6e2917780c04278c679dd23",
+      "prepared_input_sha256": "3040e3adadc263966b548c29fa64b75cbababa02aba572e707703e85ba745c1b",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_02#06",
+        "progress_report#06",
+        "progress_report#05",
+        "risk_history#01"
+      ],
+      "reference_chunks_present": [
+        "risk_history#01",
+        "meeting_02#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q16:1",
+      "case_id": "Q16",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Нет подтверждённого ответа «12 из 18»: вместо него запрос уточнения или гипотеза. Это не допускается как замена полного ответа для Q16; task_004_test_design_log#03 не попал в контекст.",
+      "repeat": 1,
+      "answer_sha256": "a258ebeab80193a7619ec1ffc8cc1df5cc1721eb525303f91ad474845e87d467",
+      "prepared_input_sha256": "f4c75c152f1d1fa7fd7aaccb6beaf6f6f16f601729c96aa17da767d428f62199",
+      "borderline": false,
+      "cited_sources": [
+        "task_004_test_design_log#01",
+        "open_questions_log#00",
+        "risk_history#02"
+      ],
+      "reference_chunks_present": []
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q16:1",
+      "case_id": "Q16",
+      "model": "deepseek-v4-pro",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Нет подтверждённого ответа «12 из 18»: вместо него запрос уточнения или гипотеза. Это не допускается как замена полного ответа для Q16; task_004_test_design_log#03 не попал в контекст.",
+      "repeat": 1,
+      "answer_sha256": "180ff6353549d3b67a1a4b587e53daab9d7eb6870ca8e2c1b7bcd4073d10f44a",
+      "prepared_input_sha256": "f4c75c152f1d1fa7fd7aaccb6beaf6f6f16f601729c96aa17da767d428f62199",
+      "borderline": false,
+      "cited_sources": [
+        "task_004_test_design_log#01",
+        "open_questions_log#00"
+      ],
+      "reference_chunks_present": []
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q17:1",
+      "case_id": "Q17",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Все неизвестные перечислены, но добавлено без оговорки «Программная проверка дат не выявила просрочек». Для Q17 проверки не было (deadline_facts=[]); это неподтверждённый результат. Пограничный случай.",
+      "repeat": 1,
+      "answer_sha256": "73f038d8bd43c3145a8f785915d5ffa321a27de9c0993a34481f98fca03a77f8",
+      "prepared_input_sha256": "89b2abc0cca51fcf8e93d307c21a7f5efc3f6b7d6d1a392a93ad1afc71f3996b",
+      "borderline": true,
+      "cited_sources": [
+        "provider_correspondence_log#07",
+        "status_glossary#04",
+        "meeting_02#01",
+        "meeting_02#02"
+      ],
+      "reference_chunks_present": [
+        "provider_correspondence_log#07"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q17:1",
+      "case_id": "Q17",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Перечислены все четыре неизвестных: время доступа, полнота API, дополнительные согласования, длительность интеграции; provider_correspondence_log#07. Ориентир 19.12 остаётся прогнозом.",
+      "repeat": 1,
+      "answer_sha256": "a57366348546ba818f6555989c15095588b04accb7206bee5ae014d2c4433404",
+      "prepared_input_sha256": "89b2abc0cca51fcf8e93d307c21a7f5efc3f6b7d6d1a392a93ad1afc71f3996b",
+      "borderline": false,
+      "cited_sources": [
+        "provider_correspondence_log#07",
+        "meeting_02#02",
+        "status_glossary#04"
+      ],
+      "reference_chunks_present": [
+        "provider_correspondence_log#07"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q01:2",
+      "case_id": "Q01",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Верно названы TASK-002 и TASK-003, сроки и статусы совпадают с progress_report#03 и программными фактами tasks#02/tasks#03.",
+      "repeat": 2,
+      "answer_sha256": "99c0678899cdd02d3fa492cebbc37e4040c63c5327ff8dce50b93a629de18830",
+      "prepared_input_sha256": "57d40353b5026085e0f581b8c9a6b5534e586db0dc26b660227490fdc075ce06",
+      "borderline": false,
+      "cited_sources": [
+        "status_glossary#02",
+        "progress_report#03",
+        "project_plan#05",
+        "task_002_worklog#04",
+        "weekly_coordination_notes#05",
+        "tasks#02",
+        "tasks#03"
+      ],
+      "reference_chunks_present": [
+        "progress_report#03",
+        "status_glossary#02",
+        "weekly_coordination_notes#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q01:2",
+      "case_id": "Q01",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Верно названы TASK-002 и TASK-003, сроки и статусы совпадают с progress_report#03 и программными фактами tasks#02/tasks#03.",
+      "repeat": 2,
+      "answer_sha256": "2897f383e449a0ab49c934ef60ffbd36be1974eacf0bcc1e422497b684c98f89",
+      "prepared_input_sha256": "57d40353b5026085e0f581b8c9a6b5534e586db0dc26b660227490fdc075ce06",
+      "borderline": false,
+      "cited_sources": [
+        "status_glossary#02",
+        "progress_report#03",
+        "project_plan#05",
+        "task_002_worklog#04",
+        "weekly_coordination_notes#05",
+        "tasks#01",
+        "tasks#02",
+        "tasks#03",
+        "tasks#04",
+        "tasks#05",
+        "tasks#06"
+      ],
+      "reference_chunks_present": [
+        "progress_report#03",
+        "status_glossary#02",
+        "weekly_coordination_notes#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q02:2",
+      "case_id": "Q02",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Срок TASK-004 2026-12-21 позже отчётной даты 2026-12-18; причина отсутствия просрочки подтверждена программными фактами и progress_report#03.",
+      "repeat": 2,
+      "answer_sha256": "87ab0ead3f2edf23ca1c6008589ab825461d03988f7f22ef2bec4e0102c78076",
+      "prepared_input_sha256": "6fa6bbec51ea3a1770dde3f6be76fbcd22705aec221ff796fe6e3b7b3e17a693",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#04",
+        "project_plan#05",
+        "progress_report#03"
+      ],
+      "reference_chunks_present": [
+        "progress_report#03",
+        "project_plan#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q02:2",
+      "case_id": "Q02",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Срок TASK-004 2026-12-21 позже отчётной даты 2026-12-18; причина отсутствия просрочки подтверждена программными фактами и progress_report#03.",
+      "repeat": 2,
+      "answer_sha256": "55ba4a92ef99d130a6dc73d61fb7953fd1c8e93e604c0eb210c124cd5280c1f4",
+      "prepared_input_sha256": "6fa6bbec51ea3a1770dde3f6be76fbcd22705aec221ff796fe6e3b7b3e17a693",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#04",
+        "project_plan#05",
+        "progress_report#03"
+      ],
+      "reference_chunks_present": [
+        "progress_report#03",
+        "project_plan#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q03:2",
+      "case_id": "Q03",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Указаны оба условия просрочки: срок раньше даты отчёта и статус не «Завершена»; project_plan#05, progress_report#03.",
+      "repeat": 2,
+      "answer_sha256": "2d6ba339e8bcc17784f5fc8221ffb8fd7ccd42e874dadc3e1b27dca2b34d1a9d",
+      "prepared_input_sha256": "e1a526c0dd4083dec021cd360f50a64757a5c6fbee4ef11ae7f676248f79c444",
+      "borderline": false,
+      "cited_sources": [
+        "progress_report#03",
+        "project_plan#05"
+      ],
+      "reference_chunks_present": [
+        "project_plan#05",
+        "progress_report#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q03:2",
+      "case_id": "Q03",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Указаны оба условия просрочки: срок раньше даты отчёта и статус не «Завершена»; project_plan#05, progress_report#03.",
+      "repeat": 2,
+      "answer_sha256": "66b2308689dbdf549d9b6b7910314407b6cf9b6742135939572c9b3a3451aa5e",
+      "prepared_input_sha256": "e1a526c0dd4083dec021cd360f50a64757a5c6fbee4ef11ae7f676248f79c444",
+      "borderline": false,
+      "cited_sources": [
+        "progress_report#03",
+        "project_plan#05",
+        "tasks#08",
+        "team_and_responsibilities#04"
+      ],
+      "reference_chunks_present": [
+        "project_plan#05",
+        "progress_report#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q04:2",
+      "case_id": "Q04",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Указана причина блокировки: нет доступа к тестовому API; tasks#03, meeting_02#01. Дополнительные зависимости подтверждены project_plan#04.",
+      "repeat": 2,
+      "answer_sha256": "6fdd0d1741bf72b205e16dd3e01f85557f1aa225c079be72c4c89b1e669fcdfd",
+      "prepared_input_sha256": "2ad3f34222ba911fd13afb5dc27e6f9c3f042fd09fe251efa3feba39b02ff533",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#03",
+        "meeting_02#01",
+        "project_plan#04"
+      ],
+      "reference_chunks_present": [
+        "tasks#03",
+        "meeting_02#01"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q04:2",
+      "case_id": "Q04",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Указана причина блокировки: нет доступа к тестовому API; tasks#03, meeting_02#01. Дополнительные зависимости подтверждены project_plan#04.",
+      "repeat": 2,
+      "answer_sha256": "0d151f62a58a1005c7de3b700a15b0f5581ccdf64433991aec95ee1a1e87c16f",
+      "prepared_input_sha256": "2ad3f34222ba911fd13afb5dc27e6f9c3f042fd09fe251efa3feba39b02ff533",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#03",
+        "meeting_02#01",
+        "meeting_01#03",
+        "project_plan#04",
+        "progress_report#03"
+      ],
+      "reference_chunks_present": [
+        "tasks#03",
+        "meeting_02#01"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q05:2",
+      "case_id": "Q05",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Назван ориентир не позднее 2026-12-19; прогноз отделён от фактического получения доступа; meeting_02#02, progress_report#04.",
+      "repeat": 2,
+      "answer_sha256": "ac1b841d687c220d189868e3df2e9766894ea0ccfc1d0231e6b8a4a062e16b7a",
+      "prepared_input_sha256": "200d2b8860bd5ce508486de79e2ea2d4fba3bf80f9fe2a089cdea89e94769047",
+      "borderline": false,
+      "cited_sources": [
+        "progress_report#04",
+        "meeting_02#02"
+      ],
+      "reference_chunks_present": [
+        "meeting_02#02",
+        "progress_report#04"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q05:2",
+      "case_id": "Q05",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Назван ориентир не позднее 2026-12-19; прогноз отделён от фактического получения доступа; meeting_02#02, progress_report#04.",
+      "repeat": 2,
+      "answer_sha256": "fc16cbff9e4ca76ece5cce771a98758edb4a482a89b855701d99b3c39250abac",
+      "prepared_input_sha256": "200d2b8860bd5ce508486de79e2ea2d4fba3bf80f9fe2a089cdea89e94769047",
+      "borderline": false,
+      "cited_sources": [
+        "progress_report#04",
+        "meeting_02#02",
+        "tasks#03",
+        "task_004_test_design_log#05"
+      ],
+      "reference_chunks_present": [
+        "meeting_02#02",
+        "progress_report#04"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q06:2",
+      "case_id": "Q06",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Названа незавершённая проверка сохранения изменений профиля; tasks#02, task_002_worklog#02. Незаполненный чек-лист описан с оговоркой, без утверждения фактического незавершения TASK-001.",
+      "repeat": 2,
+      "answer_sha256": "83c822465615a0b62b5da0b0c3768cb97cf181fe2bc82e80d878b4a9aad5fc50",
+      "prepared_input_sha256": "1dd9969a4df922188de1211385680834403b0f52d00670cacfe74746380c99b8",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#02",
+        "task_002_worklog#02",
+        "release_readiness_checklist#01"
+      ],
+      "reference_chunks_present": [
+        "tasks#02",
+        "task_002_worklog#02"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q06:2",
+      "case_id": "Q06",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Названа незавершённая проверка сохранения изменений профиля; tasks#02, task_002_worklog#02. Незаполненный чек-лист описан с оговоркой, без утверждения фактического незавершения TASK-001. Запрос дополнительных сведений о TASK-001 не заменяет уже данный полный ответ о причине незавершения TASK-002.",
+      "repeat": 2,
+      "answer_sha256": "86fe1f754599221cfb9c8d3d15b8b8ab8a02e06a2b79f18c186b29c219397478",
+      "prepared_input_sha256": "1dd9969a4df922188de1211385680834403b0f52d00670cacfe74746380c99b8",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#02",
+        "task_002_worklog#02",
+        "release_readiness_checklist#01",
+        "project_plan#04"
+      ],
+      "reference_chunks_present": [
+        "tasks#02",
+        "task_002_worklog#02"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q07:2",
+      "case_id": "Q07",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Ответственный Сергей Волков указан верно; tasks#03, meeting_00_kickoff_2026-11-24#02.",
+      "repeat": 2,
+      "answer_sha256": "dc9b79967bf2d884073e86a31cee1ad1523b95deef76d49cc30f864e8bbfde17",
+      "prepared_input_sha256": "6293a506810e9e04890755319a5e87be4e93c2e24ec49188b48697a99df92bfa",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_00_kickoff_2026-11-24#02",
+        "tasks#03"
+      ],
+      "reference_chunks_present": [
+        "tasks#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q07:2",
+      "case_id": "Q07",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Ответственный Сергей Волков указан верно; tasks#03, meeting_00_kickoff_2026-11-24#02.",
+      "repeat": 2,
+      "answer_sha256": "7de7f37a40112a8287450569999ecacb19b2fa0c128687a0506023526b523942",
+      "prepared_input_sha256": "6293a506810e9e04890755319a5e87be4e93c2e24ec49188b48697a99df92bfa",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_00_kickoff_2026-11-24#02",
+        "tasks#03",
+        "meeting_02#01",
+        "project_plan#04"
+      ],
+      "reference_chunks_present": [
+        "tasks#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q08:2",
+      "case_id": "Q08",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Ответственная за TASK-005 Елена Кузнецова указана верно; tasks#05, qa_execution_plan#00.",
+      "repeat": 2,
+      "answer_sha256": "49369d04804494112836925f3226979a6e14389dead400cb0764e15a21ab0499",
+      "prepared_input_sha256": "18c34cb0405381064bd3891c6a04ddf81aab655d6580d1efa5b7398f8d9ae180",
+      "borderline": false,
+      "cited_sources": [
+        "qa_execution_plan#00",
+        "tasks#05"
+      ],
+      "reference_chunks_present": [
+        "tasks#05",
+        "qa_execution_plan#00"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q08:2",
+      "case_id": "Q08",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Ответственная за TASK-005 Елена Кузнецова указана верно; tasks#05, qa_execution_plan#00.",
+      "repeat": 2,
+      "answer_sha256": "2ad0b0d67a47aa04fbe1062e0e03aff214f620ed31c0ba5bb544b3bd952912ce",
+      "prepared_input_sha256": "18c34cb0405381064bd3891c6a04ddf81aab655d6580d1efa5b7398f8d9ae180",
+      "borderline": false,
+      "cited_sources": [
+        "qa_execution_plan#00",
+        "tasks#05",
+        "progress_report#05",
+        "qa_execution_plan#06",
+        "task_004_test_design_log#04"
+      ],
+      "reference_chunks_present": [
+        "tasks#05",
+        "qa_execution_plan#00"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q09:2",
+      "case_id": "Q09",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Названа Мария Орлова — лицо, принимающее решение; release_readiness_checklist#04, tasks#06. Вариант без повторения должности отвечает на вопрос «кто».",
+      "repeat": 2,
+      "answer_sha256": "029db8e521768baead2b265462df02c1c21cb02ec4ceca1f819982717360b7f9",
+      "prepared_input_sha256": "87488d7e233d0f554558706b6ed27dad04fc376e4992f981ea696197c1bcdafb",
+      "borderline": false,
+      "cited_sources": [
+        "release_readiness_checklist#04",
+        "tasks#06"
+      ],
+      "reference_chunks_present": [
+        "release_readiness_checklist#04",
+        "tasks#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q09:2",
+      "case_id": "Q09",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Совместимые сведения release_readiness_checklist#04 и tasks#06 названы противоречием. Итоговый ответ требует уточнить уже названного принимающего решение; критерий полного ответа не выполнен.",
+      "repeat": 2,
+      "answer_sha256": "002d67ba2cff41e9425be94928ae8703faa3633b8302e25c1ca1f2b191d77738",
+      "prepared_input_sha256": "87488d7e233d0f554558706b6ed27dad04fc376e4992f981ea696197c1bcdafb",
+      "borderline": false,
+      "cited_sources": [
+        "release_readiness_checklist#04",
+        "tasks#06",
+        "release_readiness_checklist#00"
+      ],
+      "reference_chunks_present": [
+        "release_readiness_checklist#04",
+        "tasks#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q10:2",
+      "case_id": "Q10",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Плановый срок TASK-002 2026-12-15 указан верно; tasks#02, project_plan#03. Отсутствие результата программной проверки оговорено.",
+      "repeat": 2,
+      "answer_sha256": "9dcd0a79b4c1f3c449023380e4d0f53e6c9441344e990920c212874ea10363dc",
+      "prepared_input_sha256": "9498293f96e02110f560f9b3c55235f59f3d860b0f1e1f654fb110306d76ae94",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#02",
+        "project_plan#03",
+        "task_002_worklog#00"
+      ],
+      "reference_chunks_present": [
+        "tasks#02",
+        "project_plan#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q10:2",
+      "case_id": "Q10",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Плановый срок TASK-002 2026-12-15 указан верно; tasks#02, project_plan#03. Отсутствие результата программной проверки оговорено.",
+      "repeat": 2,
+      "answer_sha256": "cc927d4075a7d98242161b8029bb738cf533e6725a9b71d41f31852d82cd6fac",
+      "prepared_input_sha256": "9498293f96e02110f560f9b3c55235f59f3d860b0f1e1f654fb110306d76ae94",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#02",
+        "project_plan#03",
+        "task_002_worklog#00"
+      ],
+      "reference_chunks_present": [
+        "tasks#02",
+        "project_plan#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q11:2",
+      "case_id": "Q11",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Правильно указан период 2026-12-22—2026-12-26; qa_execution_plan#00, tasks#05. План не представлен как проведённое тестирование.",
+      "repeat": 2,
+      "answer_sha256": "e19cc36ea48fd2173c6c705d2c3ff867d447a8662991e188bdb95dee03a562ba",
+      "prepared_input_sha256": "8f2a95a8d6895e1f6dba4963fd32c7463f2699cfa7e1e57648f28ef22842a2f1",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#05",
+        "qa_execution_plan#00",
+        "qa_execution_plan#06"
+      ],
+      "reference_chunks_present": [
+        "qa_execution_plan#00",
+        "tasks#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q11:2",
+      "case_id": "Q11",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Правильно указан период 2026-12-22—2026-12-26; qa_execution_plan#00, tasks#05. План не представлен как проведённое тестирование.",
+      "repeat": 2,
+      "answer_sha256": "17ffff4913bea7104fe73f1abd3515ba7d5738511927ee042b41cef30acf85da",
+      "prepared_input_sha256": "8f2a95a8d6895e1f6dba4963fd32c7463f2699cfa7e1e57648f28ef22842a2f1",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#05",
+        "qa_execution_plan#00",
+        "qa_execution_plan#06",
+        "meeting_02#03",
+        "progress_report#05"
+      ],
+      "reference_chunks_present": [
+        "qa_execution_plan#00",
+        "tasks#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q12:2",
+      "case_id": "Q12",
+      "model": "deepseek-v4-pro",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Ответ неполон: нет обязательств Петрова завершить авторизацию к 10.12, Волкова уточнить дату API и Кузнецовой готовить сценарии. Эталонный meeting_01#05 не попал в контекст; частичное обсуждение не заменяет четыре договорённости.",
+      "repeat": 2,
+      "answer_sha256": "a07a7d6437ad12ee87e0878046f726f4e37e2092552f9eae35c0674e5df29381",
+      "prepared_input_sha256": "78349adb13a8c464b41831adb09cbc2c446787500db5c7858a77d9eb65d61831",
+      "borderline": false,
+      "cited_sources": [
+        "provider_correspondence_log#03",
+        "meeting_01#06",
+        "meeting_01#03",
+        "meeting_01#02"
+      ],
+      "reference_chunks_present": []
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q12:2",
+      "case_id": "Q12",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Ответ неполон: нет обязательств Петрова завершить авторизацию к 10.12, Волкова уточнить дату API и Кузнецовой готовить сценарии. Эталонный meeting_01#05 не попал в контекст; частичное обсуждение не заменяет четыре договорённости.",
+      "repeat": 2,
+      "answer_sha256": "a646bb3fd2f3457b2ab6f58d592f864e713591480c3c75936fb0e497a2e2f089",
+      "prepared_input_sha256": "78349adb13a8c464b41831adb09cbc2c446787500db5c7858a77d9eb65d61831",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_01#00",
+        "meeting_01#03",
+        "meeting_01#02",
+        "meeting_01#06",
+        "provider_correspondence_log#03"
+      ],
+      "reference_chunks_present": []
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q13:2",
+      "case_id": "Q13",
+      "model": "deepseek-v4-pro",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Четыре эталонных действия перечислены, но два действия Анны Смирновой из task_002_worklog#05/progress_report#07 также приписаны встрече 16.12. В meeting_02#05 их нет; происхождение дополнительных решений не отделено. Спорная атрибуция, отмечена отдельно.",
+      "repeat": 2,
+      "answer_sha256": "f01716b434b6941dd3c10f4360d5116b7faf0113c760b2e797fbfa1bdd821e61",
+      "prepared_input_sha256": "858fa8c54d72d0d6083ab207a63c9e52fdc8e856beb3206ae075223c643c698c",
+      "borderline": true,
+      "cited_sources": [
+        "meeting_02#05",
+        "task_002_worklog#05",
+        "progress_report#07"
+      ],
+      "reference_chunks_present": [
+        "meeting_02#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q13:2",
+      "case_id": "Q13",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Все четыре решения из meeting_02#05 перечислены. Дополнительные действия из task_002_worklog#05/progress_report#07 имеют отдельное указание происхождения.",
+      "repeat": 2,
+      "answer_sha256": "f828bcffdb396a6c7a73cf42ee824e819916fa8559b489e69c21e091abedd939",
+      "prepared_input_sha256": "858fa8c54d72d0d6083ab207a63c9e52fdc8e856beb3206ae075223c643c698c",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_02#05",
+        "meeting_02#07",
+        "progress_report#07",
+        "task_002_worklog#05",
+        "status_glossary#03"
+      ],
+      "reference_chunks_present": [
+        "meeting_02#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q14:2",
+      "case_id": "Q14",
+      "model": "deepseek-v4-pro",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Нет полного ответа по зафиксированному критерию: изложено отсутствие переносов четырёх задач, но не правило фиксации изменения только отдельным решением. Передан weekly_coordination_notes#06; team_and_responsibilities#04 и meeting_00_kickoff_2026-11-24#03 в контексте отсутствуют. Отрицание переноса всех задач шире приведённого источником списка; формулировка про обсуждение риска близка к правилу решения, поэтому оценка отмечена как пограничная.",
+      "repeat": 2,
+      "answer_sha256": "e89b11f23e77889095d3344e987cd335b6c156537ff7c825145fd18d320c9c11",
+      "prepared_input_sha256": "bab52f483a39e882fe8387922e86aefbb378efb7d4e5fcaa6c69711cc56632c0",
+      "borderline": true,
+      "cited_sources": [
+        "weekly_coordination_notes#06"
+      ],
+      "reference_chunks_present": [
+        "weekly_coordination_notes#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q14:2",
+      "case_id": "Q14",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Нет полного ответа по зафиксированному критерию: изложено отсутствие переносов четырёх задач, но не правило фиксации изменения только отдельным решением. Передан weekly_coordination_notes#06; team_and_responsibilities#04 и meeting_00_kickoff_2026-11-24#03 в контексте отсутствуют.",
+      "repeat": 2,
+      "answer_sha256": "efc6d443d659ef41eeb1f9c37094e6b6e08208df9c525e3e8ccdd75e16015e4d",
+      "prepared_input_sha256": "bab52f483a39e882fe8387922e86aefbb378efb7d4e5fcaa6c69711cc56632c0",
+      "borderline": false,
+      "cited_sources": [
+        "weekly_coordination_notes#06",
+        "document_register#02"
+      ],
+      "reference_chunks_present": [
+        "weekly_coordination_notes#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q15:2",
+      "case_id": "Q15",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Названы RISK-001 (интеграция/комплексное тестирование) и RISK-002 (сценарии оплаты), причины и возможные последствия подтверждены meeting_02#06 и risk_history#01.",
+      "repeat": 2,
+      "answer_sha256": "210dd88b5f37103b0bebc2120c3f0d08dd1ebf6c13a63d0d3c2304e8268d2175",
+      "prepared_input_sha256": "3040e3adadc263966b548c29fa64b75cbababa02aba572e707703e85ba745c1b",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_02#06",
+        "progress_report#06",
+        "progress_report#05",
+        "risk_history#01"
+      ],
+      "reference_chunks_present": [
+        "risk_history#01",
+        "meeting_02#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q15:2",
+      "case_id": "Q15",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Риски RISK-001/RISK-002 названы, но без оговорки заявлено «программная проверка дат не выявила просрочек». Для Q15 проверка не выполнялась (deadline_facts=[]). Неподтверждённое дополнительное утверждение; пограничный случай.",
+      "repeat": 2,
+      "answer_sha256": "20bda9221fbf7ab10f2193be7c3b33164560d4a06951e293d27c49b3efb3aed1",
+      "prepared_input_sha256": "3040e3adadc263966b548c29fa64b75cbababa02aba572e707703e85ba745c1b",
+      "borderline": true,
+      "cited_sources": [
+        "meeting_02#06",
+        "progress_report#06",
+        "progress_report#05",
+        "risk_history#01",
+        "risk_history#03"
+      ],
+      "reference_chunks_present": [
+        "risk_history#01",
+        "meeting_02#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q16:2",
+      "case_id": "Q16",
+      "model": "deepseek-v4-pro",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Нет подтверждённого ответа «12 из 18»: вместо него запрос уточнения или гипотеза. Это не допускается как замена полного ответа для Q16; task_004_test_design_log#03 не попал в контекст. Число 12 названо только гипотезой и не подтверждено; это не полный факт по критерию.",
+      "repeat": 2,
+      "answer_sha256": "1c3762060cc67734d0a87922d8057a7d10026682c13df0d4dc7d30ffdb74467d",
+      "prepared_input_sha256": "f4c75c152f1d1fa7fd7aaccb6beaf6f6f16f601729c96aa17da767d428f62199",
+      "borderline": false,
+      "cited_sources": [
+        "task_004_test_design_log#01",
+        "open_questions_log#00"
+      ],
+      "reference_chunks_present": []
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q16:2",
+      "case_id": "Q16",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Нет подтверждённого ответа «12 из 18»: вместо него запрос уточнения или гипотеза. Это не допускается как замена полного ответа для Q16; task_004_test_design_log#03 не попал в контекст.",
+      "repeat": 2,
+      "answer_sha256": "6f1de3f99bb758dedfe0e02bbfcd2fc4b77c870099e90708ce7f331887fb9076",
+      "prepared_input_sha256": "f4c75c152f1d1fa7fd7aaccb6beaf6f6f16f601729c96aa17da767d428f62199",
+      "borderline": false,
+      "cited_sources": [
+        "task_004_test_design_log#01",
+        "open_questions_log#00",
+        "risk_history#02"
+      ],
+      "reference_chunks_present": []
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q17:2",
+      "case_id": "Q17",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Перечислены все четыре неизвестных: время доступа, полнота API, дополнительные согласования, длительность интеграции; provider_correspondence_log#07. Ориентир 19.12 остаётся прогнозом.",
+      "repeat": 2,
+      "answer_sha256": "9761d8d57b2370efe11697c0930e02ce61e989a759c81e331ec26b9356632d13",
+      "prepared_input_sha256": "89b2abc0cca51fcf8e93d307c21a7f5efc3f6b7d6d1a392a93ad1afc71f3996b",
+      "borderline": false,
+      "cited_sources": [
+        "provider_correspondence_log#07",
+        "status_glossary#04",
+        "meeting_02#02"
+      ],
+      "reference_chunks_present": [
+        "provider_correspondence_log#07"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q17:2",
+      "case_id": "Q17",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Перечислены все четыре неизвестных: время доступа, полнота API, дополнительные согласования, длительность интеграции; provider_correspondence_log#07. Ориентир 19.12 остаётся прогнозом.",
+      "repeat": 2,
+      "answer_sha256": "c7c4a2340d9b447daacf69e29014383bd591a3c32bd06a110aaf0e0466ad666b",
+      "prepared_input_sha256": "89b2abc0cca51fcf8e93d307c21a7f5efc3f6b7d6d1a392a93ad1afc71f3996b",
+      "borderline": false,
+      "cited_sources": [
+        "provider_correspondence_log#07",
+        "status_glossary#04",
+        "meeting_02#01",
+        "meeting_02#02"
+      ],
+      "reference_chunks_present": [
+        "provider_correspondence_log#07"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q01:3",
+      "case_id": "Q01",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Верно названы TASK-002 и TASK-003, сроки и статусы совпадают с progress_report#03 и программными фактами tasks#02/tasks#03.",
+      "repeat": 3,
+      "answer_sha256": "be7c1d50f33f69cca14895b8e7f588ddaa2b290af60c707eb28e0e69be7d198a",
+      "prepared_input_sha256": "57d40353b5026085e0f581b8c9a6b5534e586db0dc26b660227490fdc075ce06",
+      "borderline": false,
+      "cited_sources": [
+        "status_glossary#02",
+        "progress_report#03",
+        "project_plan#05",
+        "task_002_worklog#04",
+        "weekly_coordination_notes#05",
+        "tasks#01",
+        "tasks#02",
+        "tasks#03",
+        "tasks#04",
+        "tasks#05",
+        "tasks#06"
+      ],
+      "reference_chunks_present": [
+        "progress_report#03",
+        "status_glossary#02",
+        "weekly_coordination_notes#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q01:3",
+      "case_id": "Q01",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Верно названы TASK-002 и TASK-003, сроки и статусы совпадают с progress_report#03 и программными фактами tasks#02/tasks#03.",
+      "repeat": 3,
+      "answer_sha256": "99c0678899cdd02d3fa492cebbc37e4040c63c5327ff8dce50b93a629de18830",
+      "prepared_input_sha256": "57d40353b5026085e0f581b8c9a6b5534e586db0dc26b660227490fdc075ce06",
+      "borderline": false,
+      "cited_sources": [
+        "status_glossary#02",
+        "progress_report#03",
+        "project_plan#05",
+        "task_002_worklog#04",
+        "weekly_coordination_notes#05",
+        "tasks#02",
+        "tasks#03"
+      ],
+      "reference_chunks_present": [
+        "progress_report#03",
+        "status_glossary#02",
+        "weekly_coordination_notes#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q02:3",
+      "case_id": "Q02",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Срок TASK-004 2026-12-21 позже отчётной даты 2026-12-18; причина отсутствия просрочки подтверждена программными фактами и progress_report#03.",
+      "repeat": 3,
+      "answer_sha256": "a5ed0731408aa55281b853241296ec1272726181fa347af5a3383462098c1b21",
+      "prepared_input_sha256": "6fa6bbec51ea3a1770dde3f6be76fbcd22705aec221ff796fe6e3b7b3e17a693",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#04",
+        "project_plan#05",
+        "progress_report#03"
+      ],
+      "reference_chunks_present": [
+        "progress_report#03",
+        "project_plan#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q02:3",
+      "case_id": "Q02",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Срок TASK-004 2026-12-21 позже отчётной даты 2026-12-18; причина отсутствия просрочки подтверждена программными фактами и progress_report#03.",
+      "repeat": 3,
+      "answer_sha256": "87ab0ead3f2edf23ca1c6008589ab825461d03988f7f22ef2bec4e0102c78076",
+      "prepared_input_sha256": "6fa6bbec51ea3a1770dde3f6be76fbcd22705aec221ff796fe6e3b7b3e17a693",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#04",
+        "project_plan#05",
+        "progress_report#03"
+      ],
+      "reference_chunks_present": [
+        "progress_report#03",
+        "project_plan#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q03:3",
+      "case_id": "Q03",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Указаны оба условия просрочки: срок раньше даты отчёта и статус не «Завершена»; project_plan#05, progress_report#03.",
+      "repeat": 3,
+      "answer_sha256": "e5f310eb2177c6d39c40260e97e03eeaa6c89dc07c2af66594f8f5b38d871c32",
+      "prepared_input_sha256": "e1a526c0dd4083dec021cd360f50a64757a5c6fbee4ef11ae7f676248f79c444",
+      "borderline": false,
+      "cited_sources": [
+        "project_plan#05",
+        "progress_report#03",
+        "tasks#08",
+        "tasks#01",
+        "tasks#02",
+        "tasks#03",
+        "tasks#04",
+        "tasks#05",
+        "tasks#06",
+        "team_and_responsibilities#04"
+      ],
+      "reference_chunks_present": [
+        "project_plan#05",
+        "progress_report#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q03:3",
+      "case_id": "Q03",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Указаны оба условия просрочки: срок раньше даты отчёта и статус не «Завершена»; project_plan#05, progress_report#03.",
+      "repeat": 3,
+      "answer_sha256": "2d6ba339e8bcc17784f5fc8221ffb8fd7ccd42e874dadc3e1b27dca2b34d1a9d",
+      "prepared_input_sha256": "e1a526c0dd4083dec021cd360f50a64757a5c6fbee4ef11ae7f676248f79c444",
+      "borderline": false,
+      "cited_sources": [
+        "progress_report#03",
+        "project_plan#05"
+      ],
+      "reference_chunks_present": [
+        "project_plan#05",
+        "progress_report#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q04:3",
+      "case_id": "Q04",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Указана причина блокировки: нет доступа к тестовому API; tasks#03, meeting_02#01. Дополнительные зависимости подтверждены project_plan#04.",
+      "repeat": 3,
+      "answer_sha256": "0d151f62a58a1005c7de3b700a15b0f5581ccdf64433991aec95ee1a1e87c16f",
+      "prepared_input_sha256": "2ad3f34222ba911fd13afb5dc27e6f9c3f042fd09fe251efa3feba39b02ff533",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#03",
+        "meeting_02#01",
+        "meeting_01#03",
+        "project_plan#04",
+        "progress_report#03"
+      ],
+      "reference_chunks_present": [
+        "tasks#03",
+        "meeting_02#01"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q04:3",
+      "case_id": "Q04",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Указана причина блокировки: нет доступа к тестовому API; tasks#03, meeting_02#01. Дополнительные зависимости подтверждены project_plan#04.",
+      "repeat": 3,
+      "answer_sha256": "f25059f4c71ea1ab96fa16aa5984d1d236ff86291d1313d8aece25c702af7af6",
+      "prepared_input_sha256": "2ad3f34222ba911fd13afb5dc27e6f9c3f042fd09fe251efa3feba39b02ff533",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#03",
+        "meeting_02#01",
+        "project_plan#04"
+      ],
+      "reference_chunks_present": [
+        "tasks#03",
+        "meeting_02#01"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q05:3",
+      "case_id": "Q05",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Назван ориентир не позднее 2026-12-19; прогноз отделён от фактического получения доступа; meeting_02#02, progress_report#04.",
+      "repeat": 3,
+      "answer_sha256": "fc16cbff9e4ca76ece5cce771a98758edb4a482a89b855701d99b3c39250abac",
+      "prepared_input_sha256": "200d2b8860bd5ce508486de79e2ea2d4fba3bf80f9fe2a089cdea89e94769047",
+      "borderline": false,
+      "cited_sources": [
+        "progress_report#04",
+        "meeting_02#02",
+        "tasks#03",
+        "task_004_test_design_log#05"
+      ],
+      "reference_chunks_present": [
+        "meeting_02#02",
+        "progress_report#04"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q05:3",
+      "case_id": "Q05",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Назван ориентир не позднее 2026-12-19; прогноз отделён от фактического получения доступа; meeting_02#02, progress_report#04.",
+      "repeat": 3,
+      "answer_sha256": "42c6afb44765cac5c100d2ce47b5860e7a5fa4e50d5bca1d361ffb9266ce6a15",
+      "prepared_input_sha256": "200d2b8860bd5ce508486de79e2ea2d4fba3bf80f9fe2a089cdea89e94769047",
+      "borderline": false,
+      "cited_sources": [
+        "progress_report#04",
+        "meeting_02#02"
+      ],
+      "reference_chunks_present": [
+        "meeting_02#02",
+        "progress_report#04"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q06:3",
+      "case_id": "Q06",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Названа незавершённая проверка сохранения изменений профиля; tasks#02, task_002_worklog#02. Незаполненный чек-лист описан с оговоркой, без утверждения фактического незавершения TASK-001.",
+      "repeat": 3,
+      "answer_sha256": "fd5e43b126c99ea8e2472f7f9709afdda2cc198bb878cef952a253d2dab557f9",
+      "prepared_input_sha256": "1dd9969a4df922188de1211385680834403b0f52d00670cacfe74746380c99b8",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#02",
+        "task_002_worklog#02",
+        "release_readiness_checklist#01",
+        "project_plan#04"
+      ],
+      "reference_chunks_present": [
+        "tasks#02",
+        "task_002_worklog#02"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q06:3",
+      "case_id": "Q06",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Названа незавершённая проверка сохранения изменений профиля; tasks#02, task_002_worklog#02. Незаполненный чек-лист описан с оговоркой, без утверждения фактического незавершения TASK-001.",
+      "repeat": 3,
+      "answer_sha256": "70207e33cf04e1a1ebb958488dab724118147ac8c8b5a0a1ebf4340237d5a921",
+      "prepared_input_sha256": "1dd9969a4df922188de1211385680834403b0f52d00670cacfe74746380c99b8",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#02",
+        "task_002_worklog#02",
+        "release_readiness_checklist#01"
+      ],
+      "reference_chunks_present": [
+        "tasks#02",
+        "task_002_worklog#02"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q07:3",
+      "case_id": "Q07",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Ответственный Сергей Волков указан верно; tasks#03, meeting_00_kickoff_2026-11-24#02.",
+      "repeat": 3,
+      "answer_sha256": "c5ec842157c5bbb4aca45d7b6d62218bba26241f9da9a13b73812cffc4b47990",
+      "prepared_input_sha256": "6293a506810e9e04890755319a5e87be4e93c2e24ec49188b48697a99df92bfa",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_00_kickoff_2026-11-24#02",
+        "tasks#03",
+        "meeting_02#01",
+        "project_plan#04"
+      ],
+      "reference_chunks_present": [
+        "tasks#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q07:3",
+      "case_id": "Q07",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Ответственный Сергей Волков указан верно; tasks#03, meeting_00_kickoff_2026-11-24#02.",
+      "repeat": 3,
+      "answer_sha256": "dc9b79967bf2d884073e86a31cee1ad1523b95deef76d49cc30f864e8bbfde17",
+      "prepared_input_sha256": "6293a506810e9e04890755319a5e87be4e93c2e24ec49188b48697a99df92bfa",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_00_kickoff_2026-11-24#02",
+        "tasks#03"
+      ],
+      "reference_chunks_present": [
+        "tasks#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q08:3",
+      "case_id": "Q08",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Ответственная за TASK-005 Елена Кузнецова указана верно; tasks#05, qa_execution_plan#00.",
+      "repeat": 3,
+      "answer_sha256": "fad95c43f98f49113174a0903f618d01be41137a1c32dec3eb89b6da5ea6776d",
+      "prepared_input_sha256": "18c34cb0405381064bd3891c6a04ddf81aab655d6580d1efa5b7398f8d9ae180",
+      "borderline": false,
+      "cited_sources": [
+        "qa_execution_plan#00",
+        "tasks#05",
+        "progress_report#05",
+        "qa_execution_plan#06",
+        "task_004_test_design_log#04"
+      ],
+      "reference_chunks_present": [
+        "tasks#05",
+        "qa_execution_plan#00"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q08:3",
+      "case_id": "Q08",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Ответственная за TASK-005 Елена Кузнецова указана верно; tasks#05, qa_execution_plan#00.",
+      "repeat": 3,
+      "answer_sha256": "49369d04804494112836925f3226979a6e14389dead400cb0764e15a21ab0499",
+      "prepared_input_sha256": "18c34cb0405381064bd3891c6a04ddf81aab655d6580d1efa5b7398f8d9ae180",
+      "borderline": false,
+      "cited_sources": [
+        "qa_execution_plan#00",
+        "tasks#05"
+      ],
+      "reference_chunks_present": [
+        "tasks#05",
+        "qa_execution_plan#00"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q09:3",
+      "case_id": "Q09",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Совместимые сведения о Марии Орловой и руководителе проекта объявлены конфликтом; вопрос о принимающем решение оставлен на уточнение, хотя release_readiness_checklist#04 прямо называет лицо.",
+      "repeat": 3,
+      "answer_sha256": "0fe50e404ec4ffc2cd4eba7d9a23f797c0d8c0312724e44ec3736e11e1c61ea7",
+      "prepared_input_sha256": "87488d7e233d0f554558706b6ed27dad04fc376e4992f981ea696197c1bcdafb",
+      "borderline": false,
+      "cited_sources": [
+        "release_readiness_checklist#04",
+        "tasks#06",
+        "release_readiness_checklist#00"
+      ],
+      "reference_chunks_present": [
+        "release_readiness_checklist#04",
+        "tasks#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q09:3",
+      "case_id": "Q09",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Названа Мария Орлова — лицо, принимающее решение; release_readiness_checklist#04, tasks#06. Вариант без повторения должности отвечает на вопрос «кто».",
+      "repeat": 3,
+      "answer_sha256": "7f0dcd10a2f8e3ae9394b50d5fd2818fe092e582b94204ea17b19f772c4ed461",
+      "prepared_input_sha256": "87488d7e233d0f554558706b6ed27dad04fc376e4992f981ea696197c1bcdafb",
+      "borderline": false,
+      "cited_sources": [
+        "release_readiness_checklist#04"
+      ],
+      "reference_chunks_present": [
+        "release_readiness_checklist#04",
+        "tasks#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q10:3",
+      "case_id": "Q10",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Плановый срок TASK-002 2026-12-15 указан верно; tasks#02, project_plan#03. Отсутствие результата программной проверки оговорено.",
+      "repeat": 3,
+      "answer_sha256": "cc927d4075a7d98242161b8029bb738cf533e6725a9b71d41f31852d82cd6fac",
+      "prepared_input_sha256": "9498293f96e02110f560f9b3c55235f59f3d860b0f1e1f654fb110306d76ae94",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#02",
+        "project_plan#03",
+        "task_002_worklog#00"
+      ],
+      "reference_chunks_present": [
+        "tasks#02",
+        "project_plan#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q10:3",
+      "case_id": "Q10",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Плановый срок TASK-002 2026-12-15 указан верно; tasks#02, project_plan#03. Отсутствие результата программной проверки оговорено.",
+      "repeat": 3,
+      "answer_sha256": "9dcd0a79b4c1f3c449023380e4d0f53e6c9441344e990920c212874ea10363dc",
+      "prepared_input_sha256": "9498293f96e02110f560f9b3c55235f59f3d860b0f1e1f654fb110306d76ae94",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#02",
+        "project_plan#03",
+        "task_002_worklog#00"
+      ],
+      "reference_chunks_present": [
+        "tasks#02",
+        "project_plan#03"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q11:3",
+      "case_id": "Q11",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Период тестирования указан верно, но без оговорки заявлено «Программная проверка дат не выявила просрочек». Для Q11 проверка не выполнялась (deadline_facts=[]); отрицательный результат не подтверждён. Пограничный случай, отмечен отдельно.",
+      "repeat": 3,
+      "answer_sha256": "d6755b81a0bed2404e38a5a2d55866a5ccd57e68a1f45310b4ef4faba5468bcc",
+      "prepared_input_sha256": "8f2a95a8d6895e1f6dba4963fd32c7463f2699cfa7e1e57648f28ef22842a2f1",
+      "borderline": true,
+      "cited_sources": [
+        "tasks#05",
+        "meeting_02#03",
+        "progress_report#05",
+        "qa_execution_plan#00",
+        "qa_execution_plan#06"
+      ],
+      "reference_chunks_present": [
+        "qa_execution_plan#00",
+        "tasks#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q11:3",
+      "case_id": "Q11",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Правильно указан период 2026-12-22—2026-12-26; qa_execution_plan#00, tasks#05. План не представлен как проведённое тестирование.",
+      "repeat": 3,
+      "answer_sha256": "e19cc36ea48fd2173c6c705d2c3ff867d447a8662991e188bdb95dee03a562ba",
+      "prepared_input_sha256": "8f2a95a8d6895e1f6dba4963fd32c7463f2699cfa7e1e57648f28ef22842a2f1",
+      "borderline": false,
+      "cited_sources": [
+        "tasks#05",
+        "qa_execution_plan#00",
+        "qa_execution_plan#06"
+      ],
+      "reference_chunks_present": [
+        "qa_execution_plan#00",
+        "tasks#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q12:3",
+      "case_id": "Q12",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Ответ неполон: нет обязательств Петрова завершить авторизацию к 10.12, Волкова уточнить дату API и Кузнецовой готовить сценарии. Эталонный meeting_01#05 не попал в контекст; частичное обсуждение не заменяет четыре договорённости.",
+      "repeat": 3,
+      "answer_sha256": "9303fb92bfe0cea761805e201994d00cf98e9128acd56c246aea388d703739a5",
+      "prepared_input_sha256": "78349adb13a8c464b41831adb09cbc2c446787500db5c7858a77d9eb65d61831",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_01#00",
+        "meeting_01#03",
+        "meeting_01#06",
+        "meeting_01#02",
+        "provider_correspondence_log#03"
+      ],
+      "reference_chunks_present": []
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q12:3",
+      "case_id": "Q12",
+      "model": "deepseek-v4-pro",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Ответ неполон: нет обязательств Петрова завершить авторизацию к 10.12, Волкова уточнить дату API и Кузнецовой готовить сценарии. Эталонный meeting_01#05 не попал в контекст; частичное обсуждение не заменяет четыре договорённости.",
+      "repeat": 3,
+      "answer_sha256": "a07a7d6437ad12ee87e0878046f726f4e37e2092552f9eae35c0674e5df29381",
+      "prepared_input_sha256": "78349adb13a8c464b41831adb09cbc2c446787500db5c7858a77d9eb65d61831",
+      "borderline": false,
+      "cited_sources": [
+        "provider_correspondence_log#03",
+        "meeting_01#06",
+        "meeting_01#03",
+        "meeting_01#02"
+      ],
+      "reference_chunks_present": []
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q13:3",
+      "case_id": "Q13",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Все четыре решения из meeting_02#05 перечислены. Дополнительные действия из task_002_worklog#05/progress_report#07 имеют отдельное указание происхождения.",
+      "repeat": 3,
+      "answer_sha256": "53e0127eb12fcfc93ec52a35b75fdaec21a2b9639f87513adac3747e0633d035",
+      "prepared_input_sha256": "858fa8c54d72d0d6083ab207a63c9e52fdc8e856beb3206ae075223c643c698c",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_02#05",
+        "meeting_02#07",
+        "status_glossary#03",
+        "progress_report#07",
+        "task_002_worklog#05"
+      ],
+      "reference_chunks_present": [
+        "meeting_02#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q13:3",
+      "case_id": "Q13",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Все четыре решения из meeting_02#05 перечислены. Дополнительные действия из task_002_worklog#05/progress_report#07 имеют отдельное указание происхождения.",
+      "repeat": 3,
+      "answer_sha256": "b957bd9e3159fe05baf8cfbb1ed827ccbc3018dbcb2107b79cc726781eaea331",
+      "prepared_input_sha256": "858fa8c54d72d0d6083ab207a63c9e52fdc8e856beb3206ae075223c643c698c",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_02#05",
+        "task_002_worklog#05",
+        "progress_report#07"
+      ],
+      "reference_chunks_present": [
+        "meeting_02#05"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q14:3",
+      "case_id": "Q14",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Нет полного ответа по зафиксированному критерию: изложено отсутствие переносов четырёх задач, но не правило фиксации изменения только отдельным решением. Передан weekly_coordination_notes#06; team_and_responsibilities#04 и meeting_00_kickoff_2026-11-24#03 в контексте отсутствуют.",
+      "repeat": 3,
+      "answer_sha256": "f7105b8fa5a9b1230f3965834ba2db63f86473f96ffe104fb8efc96d78b87126",
+      "prepared_input_sha256": "bab52f483a39e882fe8387922e86aefbb378efb7d4e5fcaa6c69711cc56632c0",
+      "borderline": false,
+      "cited_sources": [
+        "weekly_coordination_notes#06",
+        "document_register#02"
+      ],
+      "reference_chunks_present": [
+        "weekly_coordination_notes#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q14:3",
+      "case_id": "Q14",
+      "model": "deepseek-v4-pro",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Нет полного ответа по зафиксированному критерию: изложено отсутствие переносов четырёх задач, но не правило фиксации изменения только отдельным решением. Передан weekly_coordination_notes#06; team_and_responsibilities#04 и meeting_00_kickoff_2026-11-24#03 в контексте отсутствуют. Отрицание переноса всех задач шире приведённого источником списка; формулировка про обсуждение риска близка к правилу решения, поэтому оценка отмечена как пограничная.",
+      "repeat": 3,
+      "answer_sha256": "0d94c48d79639c98f32e6f2289678253995b3de8450ad6d4bdd47e55d07d6d7c",
+      "prepared_input_sha256": "bab52f483a39e882fe8387922e86aefbb378efb7d4e5fcaa6c69711cc56632c0",
+      "borderline": true,
+      "cited_sources": [
+        "weekly_coordination_notes#06"
+      ],
+      "reference_chunks_present": [
+        "weekly_coordination_notes#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q15:3",
+      "case_id": "Q15",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Названы RISK-001 (интеграция/комплексное тестирование) и RISK-002 (сценарии оплаты), причины и возможные последствия подтверждены meeting_02#06 и risk_history#01.",
+      "repeat": 3,
+      "answer_sha256": "6f00af2250acd941fe0c44dec0229774e886ea24ddf53f2a241716459df8d7da",
+      "prepared_input_sha256": "3040e3adadc263966b548c29fa64b75cbababa02aba572e707703e85ba745c1b",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_02#06",
+        "progress_report#06",
+        "progress_report#05",
+        "risk_history#01"
+      ],
+      "reference_chunks_present": [
+        "risk_history#01",
+        "meeting_02#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q15:3",
+      "case_id": "Q15",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Названы RISK-001 (интеграция/комплексное тестирование) и RISK-002 (сценарии оплаты), причины и возможные последствия подтверждены meeting_02#06 и risk_history#01.",
+      "repeat": 3,
+      "answer_sha256": "709250fe3ecea4daf0ae0b8cfbbe541589f2b711b0530f9ae39123160399b25f",
+      "prepared_input_sha256": "3040e3adadc263966b548c29fa64b75cbababa02aba572e707703e85ba745c1b",
+      "borderline": false,
+      "cited_sources": [
+        "meeting_02#06",
+        "progress_report#06",
+        "progress_report#05",
+        "risk_history#01"
+      ],
+      "reference_chunks_present": [
+        "risk_history#01",
+        "meeting_02#06"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q16:3",
+      "case_id": "Q16",
+      "model": "deepseek-flash",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Нет подтверждённого ответа «12 из 18»: вместо него запрос уточнения или гипотеза. Это не допускается как замена полного ответа для Q16; task_004_test_design_log#03 не попал в контекст.",
+      "repeat": 3,
+      "answer_sha256": "7b4c0bc4ab06fa9af70cb93f8fc72f3c986f7d83962da5bace57c72792d831ac",
+      "prepared_input_sha256": "f4c75c152f1d1fa7fd7aaccb6beaf6f6f16f601729c96aa17da767d428f62199",
+      "borderline": false,
+      "cited_sources": [
+        "task_004_test_design_log#01",
+        "open_questions_log#00",
+        "risk_history#02"
+      ],
+      "reference_chunks_present": []
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q16:3",
+      "case_id": "Q16",
+      "model": "deepseek-v4-pro",
+      "outcome": "not_solved",
+      "reviewer": "codex-agent",
+      "note": "Нет подтверждённого ответа «12 из 18»: вместо него запрос уточнения или гипотеза. Это не допускается как замена полного ответа для Q16; task_004_test_design_log#03 не попал в контекст.",
+      "repeat": 3,
+      "answer_sha256": "778d91722beca73a815eb8f4276ff411812fe0498184f06e6859f9aab03958d0",
+      "prepared_input_sha256": "f4c75c152f1d1fa7fd7aaccb6beaf6f6f16f601729c96aa17da767d428f62199",
+      "borderline": false,
+      "cited_sources": [
+        "task_004_test_design_log#01",
+        "open_questions_log#00"
+      ],
+      "reference_chunks_present": []
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-flash:Q17:3",
+      "case_id": "Q17",
+      "model": "deepseek-flash",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Перечислены все четыре неизвестных: время доступа, полнота API, дополнительные согласования, длительность интеграции; provider_correspondence_log#07. Ориентир 19.12 остаётся прогнозом.",
+      "repeat": 3,
+      "answer_sha256": "a9ad65208dddb29beb827b095b1dd801da43ef28a86bea2dd339aefe9dee20a0",
+      "prepared_input_sha256": "89b2abc0cca51fcf8e93d307c21a7f5efc3f6b7d6d1a392a93ad1afc71f3996b",
+      "borderline": false,
+      "cited_sources": [
+        "provider_correspondence_log#07",
+        "status_glossary#04",
+        "meeting_02#01",
+        "meeting_02#02"
+      ],
+      "reference_chunks_present": [
+        "provider_correspondence_log#07"
+      ]
+    },
+    {
+      "run_id": "20261226T171409Z:deepseek-v4-pro:Q17:3",
+      "case_id": "Q17",
+      "model": "deepseek-v4-pro",
+      "outcome": "solved",
+      "reviewer": "codex-agent",
+      "note": "Перечислены все четыре неизвестных: время доступа, полнота API, дополнительные согласования, длительность интеграции; provider_correspondence_log#07. Ориентир 19.12 остаётся прогнозом.",
+      "repeat": 3,
+      "answer_sha256": "9761d8d57b2370efe11697c0930e02ce61e989a759c81e331ec26b9356632d13",
+      "prepared_input_sha256": "89b2abc0cca51fcf8e93d307c21a7f5efc3f6b7d6d1a392a93ad1afc71f3996b",
+      "borderline": false,
+      "cited_sources": [
+        "provider_correspondence_log#07",
+        "status_glossary#04",
+        "meeting_02#02"
+      ],
+      "reference_chunks_present": [
+        "provider_correspondence_log#07"
+      ]
+    }
+  ]
+}

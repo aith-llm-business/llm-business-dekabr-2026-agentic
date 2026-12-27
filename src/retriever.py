@@ -14,7 +14,7 @@ from collections import Counter
 from dataclasses import dataclass
 
 from .chunker import Chunk
-from .text_processing import tokenize
+from .text_processing import date_tokens, tokenize
 
 DEFAULT_TOP_K = 5
 
@@ -33,11 +33,15 @@ class BM25Retriever:
         self.k1 = k1
         self.b = b
 
+        years = {int(token[:4]) for chunk in chunks
+                 for token in date_tokens(chunk.search_text) if token[:4].isdigit()}
+        self.default_year = next(iter(years)) if len(years) == 1 else None
+
         self._tf: list[Counter[str]] = []
         self._len: list[int] = []
         df: Counter[str] = Counter()
         for chunk in chunks:
-            tokens = tokenize(chunk.search_text)
+            tokens = tokenize(chunk.search_text, self.default_year)
             tf = Counter(tokens)
             self._tf.append(tf)
             self._len.append(len(tokens))
@@ -68,7 +72,7 @@ class BM25Retriever:
         """
         if top_k <= 0:
             return []
-        query_tokens = list(dict.fromkeys(tokenize(query)))
+        query_tokens = list(dict.fromkeys(tokenize(query, self.default_year)))
         if not query_tokens:
             return []
         scored = [

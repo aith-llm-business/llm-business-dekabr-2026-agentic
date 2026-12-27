@@ -1,0 +1,23 @@
+{
+  "experiment_id": "20261226T171409Z",
+  "experiment_date": "2026-12-26",
+  "source_currency": "CNY",
+  "report_currency": "USD",
+  "cny_per_usd": 6.7004,
+  "fx_rate_date": "2026-12-25",
+  "fx_checked_at": "2026-12-27",
+  "fx_source": "https://www.chinamoney.org.cn/chinese/bkccpr/index.html?tab=2",
+  "fx_description": "CFETS central parity, последний рабочий день перед субботой 26 декабря: 1 USD = 6.7004 CNY. Справочный курс для единой валюты сравнения, не банковский курс фактического пополнения.",
+  "tariff_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "tariffs_checked_at": "2026-12-26",
+  "models": {
+    "deepseek-flash": {
+      "off_peak": {"input_per_million": 1.0, "cache_read_per_million": 0.02, "output_per_million": 4.0},
+      "peak": {"input_per_million": 2.0, "cache_read_per_million": 0.04, "output_per_million": 8.0}
+    },
+    "deepseek-v4-pro": {
+      "off_peak": {"input_per_million": 4.5, "cache_read_per_million": 0.15, "output_per_million": 13.5},
+      "peak": {"input_per_million": 9.0, "cache_read_per_million": 0.30, "output_per_million": 27.0}
+    }
+  }
+}

@@ -8,6 +8,7 @@ Snowball) реализован на регулярных выражениях. �
 from __future__ import annotations
 
 import re
+from datetime import date
 from functools import lru_cache
 
 # --- Стеммер Портера для русского языка -----------------------------------
@@ -82,10 +83,42 @@ STOPWORDS = frozenset(
     """.split()
 )
 
+_MONTHS = {
+    name: number for number, name in enumerate(
+        "января февраля марта апреля мая июня июля августа сентября октября ноября декабря".split(), 1
+    )
+}
+_DATE_RE = re.compile(
+    r"(?<![\w-])(?:(?P<iso>\d{4}-\d{2}-\d{2})|"
+    r"(?P<day>\d{1,2})\s+(?P<month>" + "|".join(_MONTHS) +
+    r")\b(?:\s+(?P<year>\d{4})\b)?)(?![\w-])"
+)
+
+
+def date_tokens(text: str, default_year: int | None = None) -> list[str]:
+    """Поисковые даты; без года сохраняется только день и месяц."""
+    return [token for match in _DATE_RE.finditer(text.lower())
+            for token in _date_match_tokens(match, default_year)]
+
+
+def _date_match_tokens(match: re.Match, default_year: int | None) -> list[str]:
+    try:
+        if match["iso"]:
+            value = date.fromisoformat(match["iso"])
+            year = value.year
+        else:
+            year = int(match["year"]) if match["year"] else default_year
+            value = date(year or 2000, _MONTHS[match["month"]], int(match["day"]))
+    except ValueError:
+        return []
+    partial = f"date-{value.month:02d}-{value.day:02d}"
+    return [value.isoformat(), partial] if year else [partial]
+
+
 _TOKEN_RE = re.compile(r"[0-9a-zа-я]+(?:[-–][0-9a-zа-я]+)*")
 
 
-def tokenize(text: str) -> list[str]:
+def tokenize(text: str, default_year: int | None = None) -> list[str]:
     """Нижний регистр, ё→е, токены с дефисом, стоп-слова, стемминг.
 
     Идентификаторы и даты с цифрами (``task-002``, ``2026-12-18``, ``risk-001``)
@@ -94,6 +127,12 @@ def tokenize(text: str) -> list[str]:
     """
     text = text.lower().replace("ё", "е")
     tokens: list[str] = []
+
+    def replace_date(match: re.Match) -> str:
+        normalized = _date_match_tokens(match, default_year)
+        return " " + " ".join(normalized) + " " if normalized else match[0]
+
+    text = _DATE_RE.sub(replace_date, text)
     for raw in _TOKEN_RE.findall(text):
         raw = raw.replace("–", "-")
         if any(ch.isdigit() for ch in raw):
